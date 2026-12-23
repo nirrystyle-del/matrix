@@ -657,6 +657,7 @@ function renderSexualityProgramHTML(result) {
   const found = findSexualityProgram(result);
 
   if (!found.item) {
+    return "";
     return (
       '<div class="energy-item programs-card sexuality-program-card sexuality-print-card">' +
         '<section class="sexuality-main-title-page">' +

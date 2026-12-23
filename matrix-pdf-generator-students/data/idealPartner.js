@@ -20,33 +20,33 @@ if (typeof escapeHtml !== "function") {
 const idealPartnerDatabase = {
   female: {
     3: {
-      plus: "Pečující, štědrý a smyslný partner, který umí kolem sebe vytvářet útulno, krásu a pocit hojnosti. S ním chce člověk budovat rodinu, užívat si života a cítit se v bezpečí.",
-      minus: "Kontrolující, náladový a náročný. Může tlačit pozorností, urážet se kvůli nedostatku péče, stavět materiální věci nad city a zasahovat do života partnera.",
-      harmony: "Vytvářet útulno, projevovat péči a nepřeměňovat vztah v kontrolu. Je důležité respektovat osobní prostor partnera a neměřit lásku pouze dárky, statusem nebo materiálními projevy."
+      plus: "Pečující, štědrý a smyslný partner, který umí kolem sebe vytvářet útulný domov, krásu a pocit hojnosti. S ním chce člověk budovat rodinu, užívat si života a cítit se v bezpečí.",
+      minus: "Kontrolující, náladový a náročný. Může dusit pozorností, urážet se kvůli nedostatku péče, stavět materiální věci nad city a zasahovat do života partnera.",
+      harmony: "Vytvářet útulnou atmosféru, projevovat péči a nepřeměňovat vztah v kontrolu. Je důležité respektovat osobní prostor partnera a neměřit lásku pouze dárky, statusem nebo materiálními projevy."
     },
     4: {
-      plus: "Spolehlivý, silný a zodpovědný partner, vedle kterého vzniká pocit opory, řádu a stability. Umí přijímat rozhodnutí, chránit, vést a převzít zodpovědnost za rodinu.",
+      plus: "Spolehlivý, silný a zodpovědný partner, vedle kterého vzniká pocit opory, řádu a stability. Umí se rozhodovat, chránit, vést a převzít zodpovědnost za rodinu.",
       minus: "Tvrdý, panovačný a tvrdohlavý. Může partnera potlačovat, všechno kontrolovat, vnucovat svá pravidla a myslet si, že správný je pouze jeho názor.",
       harmony: "Učit se jemnosti, dialogu a respektu k volbě partnera. Je důležité nebojovat ve vztahu o moc, ale budovat svazek, ve kterém je opora, důvěra a zralá zodpovědnost."
     },
     5: {
       plus: "Moudrý, věrný a spolehlivý partner se silnými hodnotami. S ním lze budovat vážný vztah, rodinu, společné tradice a cítit, že je vedle vás člověk s vnitřní oporou.",
-      minus: "Poučující, kategorický a příliš správný. Může kritizovat, vnucovat své názory, žít podle přísných pravidel a nepřijímat jiný pohled na život.",
+      minus: "Poučující, kategorický a příliš zásadový. Může kritizovat, vnucovat své názory, žít podle přísných pravidel a nepřijímat jiný pohled na život.",
       harmony: "Respektovat společné hodnoty, ale nepřeměňovat vztah v systém pravidel. Je důležité více si navzájem naslouchat, hledat kompromisy a nedokazovat svou pravdu za každou cenu."
     },
     6: {
       plus: "Romantický, krásný a milující partner, se kterým je ve vztahu mnoho citů, něhy, estetiky a přitažlivosti. Umí vytvářet atmosféru lásky, svátečnosti a emocionální blízkosti.",
-      minus: "Závislý na vztahu, nestálý nebo povrchní. Může příliš chtít se líbit, žárlit, idealizovat lásku nebo ztrácet sám sebe v partnerovi.",
+      minus: "Závislý na vztahu, nestálý nebo povrchní. Může se příliš snažit líbit, žárlit, idealizovat lásku nebo ztrácet sám sebe v partnerovi.",
       harmony: "Vybírat si vztah z lásky, ne ze strachu ze samoty. Je důležité pečovat o sebe, zachovávat si vnitřní oporu a pravidelně do vztahu přidávat romantiku, krásu a živé emoce."
     },
     7: {
       plus: "Aktivní, cílevědomý a silný partner, který vede dopředu, inspiruje k pohybu a nedovolí životu ustrnout. S ním mohou přicházet cesty, rozvoj, velké cíle a výrazné události.",
-      minus: "Netrpělivý, ostrý a příliš bojovný. Může tlačit, všechno urychlovat, konfliktovat, bojovat za svou pravdu nebo naopak upadat do apatie a nic nedotahovat do konce.",
+      minus: "Netrpělivý, ostrý a příliš bojovný. Může tlačit, všechno urychlovat, vyvolávat konflikty, bojovat za svou pravdu nebo naopak upadat do apatie a nic nedotahovat do konce.",
       harmony: "Stanovovat si společné cíle a jít k nim společně. Je důležité přidávat do vztahu cestování, aktivitu a nové dojmy, ale nepřeměňovat svazek v boj nebo věčný závod."
     },
     8: {
       plus: "Čestný, spravedlivý a zodpovědný partner, který si cení rovnováhy, respektu a poctivých dohod. S ním je důležité všechno otevřeně probírat, protože cítí lež a nespravedlnost.",
-      minus: "Odsuzující, urážlivý a puntičkářský. Může neustále hledat, kdo má pravdu a kdo je vinen, připomínat minulé chyby a vnímat vztah jako soud nebo věčné vyjasňování spravedlnosti.",
+      minus: "Odsuzující, urážlivý a puntičkářský. Může neustále hledat, kdo má pravdu a kdo je vinen, připomínat minulé chyby a vnímat vztah jako soud nebo věčné dohadování o spravedlnosti.",
       harmony: "Budovat vztah na čestnosti, rovnocenné výměně a jasných dohodách. Je důležité nehromadit křivdy, nesoudit partnera příliš přísně a učit se vidět příčinu situací, ne jen viníka."
     },
     9: {
@@ -57,7 +57,7 @@ const idealPartnerDatabase = {
     10: {
       plus: "Lehký, šťastný a živý partner, vedle kterého se objevují nové možnosti, zajímavé události a pocit, že život sám vede správným směrem. S ním se vztah může rozvíjet přirozeně a v proudu.",
       minus: "Pasivní, nestabilní a pesimistický. Může čekat, že se všechno vyřeší samo, bát se volby, komplikovat jednoduché věci a ztrácet šťastné příležitosti.",
-      harmony: "Důvěřovat proudu života, ale neplout úplně bez kormidla. Je důležité společně přijímat rozhodnutí, nenabalovat na sebe problémy a vybírat to, co přináší radost a pocit pohybu."
+      harmony: "Důvěřovat proudu života, ale neplout úplně bez kormidla. Je důležité společně se rozhodovat, nenabalovat na sebe problémy a vybírat to, co přináší radost a pocit pohybu."
     },
     11: {
       plus: "Silný, vášnivý a energický partner s velkým vnitřním potenciálem. Vedle něj je hodně přitažlivosti, živé energie, odvahy a touhy jednat.",
@@ -65,33 +65,33 @@ const idealPartnerDatabase = {
       harmony: "Směřovat silnou energii do sportu, cílů, vášně a rozvoje, ne do hádek a kontroly. Je důležité učit se jemněji vyjadřovat emoce a nepřeměňovat lásku v boj."
     },
     12: {
-      plus: "Vnímavý, hluboký a neobvyklý partner, který umí dívat se na život z jiného úhlu. Může být velmi pečující, chápavý a připravený podpořit v náročných obdobích.",
+      plus: "Vnímavý, hluboký a neobvyklý partner, který se umí dívat na život z jiného úhlu. Může být velmi pečující, chápavý a připravený podpořit v náročných obdobích.",
       minus: "Obětující se, závislý a urážlivý. Může trpět, zachraňovat všechny kolem sebe, poutat k sobě partnera a žít s pocitem, že ho nikdo nemiluje a neoceňuje.",
       harmony: "Nestavět svazek na oběti a zachraňování. Je důležité zachovávat lásku k sobě, nerozpouštět se v partnerovi a pouštět staré křivdy, aby vztah neuvízl v minulosti."
     },
     13: {
-      plus: "Silný partner-transformátor, vedle kterého se život obnovuje, staré odchází a člověk vystupuje na novou úroveň. Pomáhá nebát se změn a odvážně začínat znovu.",
+      plus: "Silný partner-transformátor, vedle kterého se život obnovuje, staré odchází a člověk se dostává na novou úroveň. Pomáhá nebát se změn a odvážně začínat znovu.",
       minus: "Ostrý, těžký a destruktivní. Může znehodnocovat minulost, prudce přerušovat vazby, tlačit změnami nebo vytvářet pocit nestability a vnitřního napětí.",
       harmony: "Nebát se změn, ale procházet jimi jemně a vědomě. Je důležité včas pouštět to, co se přežilo, a neničit vztah kvůli impulzu, bolesti nebo strachu z blízkosti."
     },
     14: {
-      plus: "Klidný, jemný a harmonický partner, vedle kterého vzniká pocit rovnováhy, přijetí a vnitřního míru. S ním lze budovat teplý, šetrný a stabilní vztah bez zbytečného dramatu.",
-      minus: "Pasivní, uzavřený nebo závislý. Může se vyhýbat výrazným emocím, utíkat od rozhovorů, snášet věci do poslední chvíle nebo ztrácet rovnováhu přes škodlivé návyky a vnitřní prázdnotu.",
-      harmony: "Zachovávat rovnováhu mezi klidem a živými city. Je důležité neodcházet do extrémů, nezamlčovat problémy a vytvářet ve vztahu jemný, čestný a stabilní rytmus."
+      plus: "Klidný, jemný a harmonický partner, vedle kterého vzniká pocit rovnováhy, přijetí a vnitřního míru. S ním lze budovat teplý, ohleduplný a stabilní vztah bez zbytečného dramatu.",
+      minus: "Pasivní, uzavřený nebo závislý. Může se vyhýbat výrazným emocím, utíkat od rozhovorů, snášet věci do poslední chvíle nebo ztrácet rovnováhu kvůli škodlivým návykům a vnitřní prázdnotě.",
+      harmony: "Zachovávat rovnováhu mezi klidem a živými city. Je důležité nezacházet do extrémů, nezamlčovat problémy a vytvářet ve vztahu jemný, čestný a stabilní rytmus."
     },
     15: {
-      plus: "Výrazný, vášnivý a magnetický partner, vedle kterého je hodně přitažlivosti, tužeb a silné energie. Může inspirovat k penězům, potěšení, odvaze a jasnějšímu životu.",
-      minus: "Žárlivý, závislý a manipulativní. Může provokovat emocionální houpačky, kontrolu, pokušení, připoutanost a vztahy, ze kterých je těžké odejít.",
-      harmony: "Nestavět spojení na závislosti, žárlivosti a manipulacích. Je důležité upřímně mluvit o touhách, penězích a hranicích a silnou vášeň směřovat do rozvoje páru."
+      plus: "Výrazný, vášnivý a magnetický partner, vedle kterého je hodně přitažlivosti, tužeb a silné energie. Může inspirovat k penězům, potěšení, odvaze a pestřejšímu životu.",
+      minus: "Žárlivý, závislý a manipulativní. Může vyvolávat emocionální houpačky, kontrolu, pokušení, připoutanost a vztahy, ze kterých je těžké odejít.",
+      harmony: "Nestavět vztah na závislosti, žárlivosti a manipulacích. Je důležité upřímně mluvit o touhách, penězích a hranicích a silnou vášeň směřovat do rozvoje páru."
     },
     16: {
-      plus: "Silný partner, který pomáhá zbořit staré scénáře a vyjít na novou úroveň. Vedle něj mohou přicházet prudké, ale důležité změny, osvobození a dospění.",
+      plus: "Silný partner, který pomáhá zbořit staré scénáře a dostat se na novou úroveň. Vedle něj mohou přicházet prudké, ale důležité změny, osvobození a dospění.",
       minus: "Ostrý, konfliktní a destruktivní. Může znehodnocovat, bořit stabilitu, provokovat hádky a vytvářet pocit, že vztah neustále prochází krizí.",
-      harmony: "Nedovádět všechno k výbuchu a neničit spojení kvůli nahromaděným křivdám. Je důležité včas upřímně probírat problémy, obnovovat vztah a po krizích stavět nový základ."
+      harmony: "Nedohánět všechno k výbuchu a neničit vztah kvůli nahromaděným křivdám. Je důležité včas upřímně probírat problémy, obnovovat vztah a po krizích stavět nový základ."
     },
     17: {
-      plus: "Inspirující, krásný a charismatický partner, vedle kterého se chce snít, věřit v sebe a projevovat se jasněji. Může být tvořivý, veřejně viditelný, lehký a velmi přitažlivý.",
-      minus: "Chladný, nedostupný nebo příliš zaměřený na pozornost k sobě. Může žít sny, slibovat víc, než skutečně dělá, a vytvářet pocit vzdálenosti.",
+      plus: "Inspirující, krásný a charismatický partner, vedle kterého se chce snít, věřit v sebe a projevovat se výrazněji. Může být tvořivý, veřejně viditelný, lehký a velmi přitažlivý.",
+      minus: "Chladný, nedostupný nebo příliš zaměřený na pozornost k sobě. Může žít ve snech, slibovat víc, než skutečně dělá, a vytvářet pocit vzdálenosti.",
       harmony: "Podporovat sny jeden druhého, ale nežít pouze fantaziemi. Je důležité dávat partnerovi uznání, inspiraci a svobodu projevu, aniž by se vztah měnil v uctívání."
     },
     18: {
@@ -105,26 +105,26 @@ const idealPartnerDatabase = {
       harmony: "Více se společně radovat, vytvářet společné svátky, podporovat jeden druhého a nesoutěžit o pozornost. Je důležité sdílet teplo, ne ho vyžadovat pouze pro sebe."
     },
     20: {
-      plus: "Zralý, rodinný a osudový partner, se kterým se mohou otevírat témata rodu, rodiny, dětí a hlubokého duchovního smyslu. Vedle něj se vztah vnímá jako ne náhodný a důležitý.",
+      plus: "Zralý, rodinný a osudový partner, se kterým se mohou otevírat témata rodu, rodiny, dětí a hlubokého duchovního smyslu. Vedle něj se vztah vnímá jako nenáhodný a důležitý.",
       minus: "Odsuzující, těžký a uvízlý v minulosti. Může tlačit rodinnými scénáři, vinou, povinností, výčitkami a neustále partnera vracet ke starým chybám.",
       harmony: "Netahat do vztahu staré křivdy a rodové scénáře. Je důležité budovat svou rodinu podle vlastních pravidel, respektovat minulost, ale nežít pouze povinností a pocitem viny."
     },
     21: {
-      plus: "Velkorysý, svobodný a světu otevřený partner, vedle kterého se chce člověk rozšiřovat, cestovat, stavět velké plány a věřit, že je možné všechno. Může inspirovat k rozvoji, stěhování a nové úrovni života.",
+      plus: "Velkorysý, svobodný a světu otevřený partner, vedle kterého chce člověk růst, cestovat, dělat velké plány a věřit, že je možné všechno. Může inspirovat k rozvoji, stěhování a nové úrovni života.",
       minus: "Odtažitý, puntičkářský a nespokojený se vším kolem. Může snít o velkém, ale nic neměnit, kritizovat realitu a emocionálně se uzavírat před partnerem.",
-      harmony: "Rozšiřovat horizonty společně: cestovat, učit se, stavět velké cíle a nezasekávat se v každodennosti. Je důležité nekritizovat všechno kolem, ale skutečně dělat kroky ke změnám."
+      harmony: "Rozšiřovat horizonty společně: cestovat, učit se, stanovovat si velké cíle a nezasekávat se v každodennosti. Je důležité nekritizovat všechno kolem, ale skutečně dělat kroky ke změnám."
     },
     22: {
-      plus: "Lehký, pozitivní a dobrodružný partner, který do vztahu přináší spontánnost, humor, svobodu a nové dojmy. S ním se život může stát jasnějším, lehčím a nečekanějším.",
+      plus: "Lehký, pozitivní a dobrodružný partner, který do vztahu přináší spontánnost, humor, svobodu a nové dojmy. S ním se život může stát pestřejším, lehčím a nečekanějším.",
       minus: "Nezodpovědný, chaotický a nespolehlivý. Může se vyhýbat závazkům, nemyslet na budoucnost, volit volné vztahy a vytvářet problémy, které potom řeší partner.",
       harmony: "Nechávat ve vztahu lehkost, hru a svobodu, ale neutíkat od zodpovědnosti. Je důležité domlouvat se na budoucnosti, penězích a hranicích, aby se spontánnost neměnila v chaos."
     },
   },
   male: {
     3: {
-      plus: "Pečující, štědrá a smyslná partnerka, která umí kolem sebe vytvářet útulno, krásu a pocit hojnosti. Vedle ní chce muž budovat rodinu, užívat si života a cítit teplo, přijetí a ženskou péči.",
-      minus: "Kontrolující, náladová a náročná. Může tlačit pozorností, urážet se kvůli nedostatku péče, stavět materiální věci nad city a příliš zasahovat do života partnera.",
-      harmony: "Vytvářet útulno, projevovat péči a nepřeměňovat vztah v kontrolu. Je důležité respektovat osobní prostor partnera a neměřit lásku pouze dárky, statusem nebo materiálními projevy."
+      plus: "Pečující, štědrá a smyslná partnerka, která umí kolem sebe vytvářet útulný domov, krásu a pocit hojnosti. Vedle ní chce muž budovat rodinu, užívat si života a cítit teplo, přijetí a ženskou péči.",
+      minus: "Kontrolující, náladová a náročná. Může dusit pozorností, urážet se kvůli nedostatku péče, stavět materiální věci nad city a příliš zasahovat do života partnera.",
+      harmony: "Vytvářet útulnou atmosféru, projevovat péči a nepřeměňovat vztah v kontrolu. Je důležité respektovat osobní prostor partnera a neměřit lásku pouze dárky, statusem nebo materiálními projevy."
     },
     4: {
       plus: "Spolehlivá, silná a zodpovědná partnerka, vedle které vzniká pocit řádu, stability a jistoty. Umí být oporou, držet slovo, řešit důležité věci a přinášet do vztahu zralost a pevnost.",
@@ -133,22 +133,22 @@ const idealPartnerDatabase = {
     },
     5: {
       plus: "Moudrá, věrná a spolehlivá partnerka se silnými hodnotami. S ní lze budovat vážný vztah, rodinu, společné tradice a cítit, že je vedle vás člověk s vnitřní oporou.",
-      minus: "Poučující, kategorická a příliš správná. Může kritizovat, vnucovat své názory, žít podle přísných pravidel a nepřijímat jiný pohled na život.",
+      minus: "Poučující, kategorická a příliš zásadová. Může kritizovat, vnucovat své názory, žít podle přísných pravidel a nepřijímat jiný pohled na život.",
       harmony: "Respektovat společné hodnoty, ale nepřeměňovat vztah v systém pravidel. Je důležité více si navzájem naslouchat, hledat kompromisy a nedokazovat svou pravdu za každou cenu."
     },
     6: {
       plus: "Romantická, krásná a milující partnerka, se kterou je ve vztahu mnoho citů, něhy, estetiky a přitažlivosti. Umí vytvářet atmosféru lásky, svátečnosti a emocionální blízkosti.",
-      minus: "Závislá na vztahu, nestálá nebo povrchní. Může příliš chtít se líbit, žárlit, idealizovat lásku nebo ztrácet sama sebe v partnerovi.",
+      minus: "Závislá na vztahu, nestálá nebo povrchní. Může se příliš snažit líbit, žárlit, idealizovat lásku nebo ztrácet sama sebe v partnerovi.",
       harmony: "Vybírat si vztah z lásky, ne ze strachu ze samoty. Je důležité pečovat o sebe, zachovávat si vnitřní oporu a pravidelně do vztahu přidávat romantiku, krásu a živé emoce."
     },
     7: {
       plus: "Aktivní, cílevědomá a silná partnerka, která motivuje k pohybu, inspiruje k rozvoji a nedovolí životu ustrnout. S ní mohou přicházet cesty, rozvoj, velké cíle a výrazné události.",
-      minus: "Netrpělivá, ostrá a příliš bojovná. Může tlačit, všechno urychlovat, konfliktovat, bojovat za svou pravdu nebo naopak upadat do apatie a nic nedotahovat do konce.",
+      minus: "Netrpělivá, ostrá a příliš bojovná. Může tlačit, všechno urychlovat, vyvolávat konflikty, bojovat za svou pravdu nebo naopak upadat do apatie a nic nedotahovat do konce.",
       harmony: "Stanovovat si společné cíle a jít k nim společně. Je důležité přidávat do vztahu cestování, aktivitu a nové dojmy, ale nepřeměňovat svazek v boj nebo věčný závod."
     },
     8: {
       plus: "Čestná, spravedlivá a zodpovědná partnerka, která si cení rovnováhy, respektu a poctivých dohod. S ní je důležité všechno otevřeně probírat, protože cítí lež a nespravedlnost.",
-      minus: "Odsuzující, urážlivá a puntičkářská. Může neustále hledat, kdo má pravdu a kdo je vinen, připomínat minulé chyby a vnímat vztah jako soud nebo věčné vyjasňování spravedlnosti.",
+      minus: "Odsuzující, urážlivá a puntičkářská. Může neustále hledat, kdo má pravdu a kdo je vinen, připomínat minulé chyby a vnímat vztah jako soud nebo věčné dohadování o spravedlnosti.",
       harmony: "Budovat vztah na čestnosti, rovnocenné výměně a jasných dohodách. Je důležité nehromadit křivdy, nesoudit partnera příliš přísně a učit se vidět příčinu situací, ne jen viníka."
     },
     9: {
@@ -159,7 +159,7 @@ const idealPartnerDatabase = {
     10: {
       plus: "Lehká, šťastná a živá partnerka, vedle které se objevují nové možnosti, zajímavé události a pocit, že život sám vede správným směrem. S ní se vztah může rozvíjet přirozeně a v proudu.",
       minus: "Pasivní, nestabilní a pesimistická. Může čekat, že se všechno vyřeší samo, bát se volby, komplikovat jednoduché věci a ztrácet šťastné příležitosti.",
-      harmony: "Důvěřovat proudu života, ale neplout úplně bez kormidla. Je důležité společně přijímat rozhodnutí, nenabalovat na sebe problémy a vybírat to, co přináší radost a pocit pohybu."
+      harmony: "Důvěřovat proudu života, ale neplout úplně bez kormidla. Je důležité společně se rozhodovat, nenabalovat na sebe problémy a vybírat to, co přináší radost a pocit pohybu."
     },
     11: {
       plus: "Silná, vášnivá a energická partnerka s velkým vnitřním potenciálem. Vedle ní je hodně přitažlivosti, živé energie, odvahy a touhy jednat.",
@@ -172,28 +172,28 @@ const idealPartnerDatabase = {
       harmony: "Nestavět svazek na oběti a zachraňování. Je důležité zachovávat lásku k sobě, nerozpouštět se v partnerovi a pouštět staré křivdy, aby vztah neuvízl v minulosti."
     },
     13: {
-      plus: "Silná partnerka-transformátorka, vedle které se život obnovuje, staré odchází a člověk vystupuje na novou úroveň. Pomáhá nebát se změn a odvážně začínat znovu.",
+      plus: "Silná partnerka-transformátorka, vedle které se život obnovuje, staré odchází a člověk se dostává na novou úroveň. Pomáhá nebát se změn a odvážně začínat znovu.",
       minus: "Ostrá, těžká a destruktivní. Může znehodnocovat minulost, prudce přerušovat vazby, tlačit změnami nebo vytvářet pocit nestability a vnitřního napětí.",
       harmony: "Nebát se změn, ale procházet jimi jemně a vědomě. Je důležité včas pouštět to, co se přežilo, a neničit vztah kvůli impulzu, bolesti nebo strachu z blízkosti."
     },
     14: {
-      plus: "Klidná, jemná a harmonická partnerka, vedle které vzniká pocit rovnováhy, přijetí a vnitřního míru. S ní lze budovat teplý, šetrný a stabilní vztah bez zbytečného dramatu.",
-      minus: "Pasivní, uzavřená nebo závislá. Může se vyhýbat výrazným emocím, utíkat od rozhovorů, snášet věci do poslední chvíle nebo ztrácet rovnováhu přes škodlivé návyky a vnitřní prázdnotu.",
-      harmony: "Zachovávat rovnováhu mezi klidem a živými city. Je důležité neodcházet do extrémů, nezamlčovat problémy a vytvářet ve vztahu jemný, čestný a stabilní rytmus."
+      plus: "Klidná, jemná a harmonická partnerka, vedle které vzniká pocit rovnováhy, přijetí a vnitřního míru. S ní lze budovat teplý, ohleduplný a stabilní vztah bez zbytečného dramatu.",
+      minus: "Pasivní, uzavřená nebo závislá. Může se vyhýbat výrazným emocím, utíkat od rozhovorů, snášet věci do poslední chvíle nebo ztrácet rovnováhu kvůli škodlivým návykům a vnitřní prázdnotě.",
+      harmony: "Zachovávat rovnováhu mezi klidem a živými city. Je důležité nezacházet do extrémů, nezamlčovat problémy a vytvářet ve vztahu jemný, čestný a stabilní rytmus."
     },
     15: {
-      plus: "Výrazná, vášnivá a magnetická partnerka, vedle které je hodně přitažlivosti, tužeb a silné energie. Může inspirovat k penězům, potěšení, odvaze a jasnějšímu životu.",
-      minus: "Žárlivá, závislá a manipulativní. Může provokovat emocionální houpačky, kontrolu, pokušení, připoutanost a vztahy, ze kterých je těžké odejít.",
-      harmony: "Nestavět spojení na závislosti, žárlivosti a manipulacích. Je důležité upřímně mluvit o touhách, penězích a hranicích a silnou vášeň směřovat do rozvoje páru."
+      plus: "Výrazná, vášnivá a magnetická partnerka, vedle které je hodně přitažlivosti, tužeb a silné energie. Může inspirovat k penězům, potěšení, odvaze a pestřejšímu životu.",
+      minus: "Žárlivá, závislá a manipulativní. Může vyvolávat emocionální houpačky, kontrolu, pokušení, připoutanost a vztahy, ze kterých je těžké odejít.",
+      harmony: "Nestavět vztah na závislosti, žárlivosti a manipulacích. Je důležité upřímně mluvit o touhách, penězích a hranicích a silnou vášeň směřovat do rozvoje páru."
     },
     16: {
-      plus: "Silná partnerka, která pomáhá zbořit staré scénáře a vyjít na novou úroveň. Vedle ní mohou přicházet prudké, ale důležité změny, osvobození a dospění.",
+      plus: "Silná partnerka, která pomáhá zbořit staré scénáře a dostat se na novou úroveň. Vedle ní mohou přicházet prudké, ale důležité změny, osvobození a dospění.",
       minus: "Ostrá, konfliktní a destruktivní. Může znehodnocovat, bořit stabilitu, provokovat hádky a vytvářet pocit, že vztah neustále prochází krizí.",
-      harmony: "Nedovádět všechno k výbuchu a neničit spojení kvůli nahromaděným křivdám. Je důležité včas upřímně probírat problémy, obnovovat vztah a po krizích stavět nový základ."
+      harmony: "Nedohánět všechno k výbuchu a neničit vztah kvůli nahromaděným křivdám. Je důležité včas upřímně probírat problémy, obnovovat vztah a po krizích stavět nový základ."
     },
     17: {
-      plus: "Inspirující, krásná a charismatická partnerka, vedle které se chce snít, věřit v sebe a projevovat se jasněji. Může být tvořivá, veřejně viditelná, lehká a velmi přitažlivá.",
-      minus: "Chladná, nedostupná nebo příliš zaměřená na pozornost k sobě. Může žít sny, slibovat víc, než skutečně dělá, a vytvářet pocit vzdálenosti.",
+      plus: "Inspirující, krásná a charismatická partnerka, vedle které se chce snít, věřit v sebe a projevovat se výrazněji. Může být tvořivá, veřejně viditelná, lehká a velmi přitažlivá.",
+      minus: "Chladná, nedostupná nebo příliš zaměřená na pozornost k sobě. Může žít ve snech, slibovat víc, než skutečně dělá, a vytvářet pocit vzdálenosti.",
       harmony: "Podporovat sny jeden druhého, ale nežít pouze fantaziemi. Je důležité dávat partnerce uznání, inspiraci a svobodu projevu, aniž by se vztah měnil v uctívání."
     },
     18: {
@@ -207,17 +207,17 @@ const idealPartnerDatabase = {
       harmony: "Více se společně radovat, vytvářet společné svátky, podporovat jeden druhého a nesoutěžit o pozornost. Je důležité sdílet teplo, ne ho vyžadovat pouze pro sebe."
     },
     20: {
-      plus: "Zralá, rodinná a osudová partnerka, se kterou se mohou otevírat témata rodu, rodiny, dětí a hlubokého duchovního smyslu. Vedle ní se vztah vnímá jako ne náhodný a důležitý.",
+      plus: "Zralá, rodinná a osudová partnerka, se kterou se mohou otevírat témata rodu, rodiny, dětí a hlubokého duchovního smyslu. Vedle ní se vztah vnímá jako nenáhodný a důležitý.",
       minus: "Odsuzující, těžká a uvízlá v minulosti. Může tlačit rodinnými scénáři, vinou, povinností, výčitkami a neustále partnera vracet ke starým chybám.",
       harmony: "Netahat do vztahu staré křivdy a rodové scénáře. Je důležité budovat svou rodinu podle vlastních pravidel, respektovat minulost, ale nežít pouze povinností a pocitem viny."
     },
     21: {
-      plus: "Velkorysá, svobodná a světu otevřená partnerka, vedle které se chce člověk rozšiřovat, cestovat, stavět velké plány a věřit, že je možné všechno. Může inspirovat k rozvoji, stěhování a nové úrovni života.",
+      plus: "Velkorysá, svobodná a světu otevřená partnerka, vedle které chce člověk růst, cestovat, dělat velké plány a věřit, že je možné všechno. Může inspirovat k rozvoji, stěhování a nové úrovni života.",
       minus: "Odtažitá, puntičkářská a nespokojená se vším kolem. Může snít o velkém, ale nic neměnit, kritizovat realitu a emocionálně se uzavírat před partnerem.",
-      harmony: "Rozšiřovat horizonty společně: cestovat, učit se, stavět velké cíle a nezasekávat se v každodennosti. Je důležité nekritizovat všechno kolem, ale skutečně dělat kroky ke změnám."
+      harmony: "Rozšiřovat horizonty společně: cestovat, učit se, stanovovat si velké cíle a nezasekávat se v každodennosti. Je důležité nekritizovat všechno kolem, ale skutečně dělat kroky ke změnám."
     },
     22: {
-      plus: "Lehká, pozitivní a dobrodružná partnerka, která do vztahu přináší spontánnost, humor, svobodu a nové dojmy. S ní se život může stát jasnějším, lehčím a nečekanějším.",
+      plus: "Lehká, pozitivní a dobrodružná partnerka, která do vztahu přináší spontánnost, humor, svobodu a nové dojmy. S ní se život může stát pestřejším, lehčím a nečekanějším.",
       minus: "Nezodpovědná, chaotická a nespolehlivá. Může se vyhýbat závazkům, nemyslet na budoucnost, volit volné vztahy a vytvářet problémy, které potom řeší partner.",
       harmony: "Nechávat ve vztahu lehkost, hru a svobodu, ale neutíkat od zodpovědnosti. Je důležité domlouvat se na budoucnosti, penězích a hranicích, aby se spontánnost neměnila v chaos."
     },
@@ -326,6 +326,7 @@ function renderIdealPartnerSingleHTML(result, gender) {
   }
 
   if (!data.plusParts.length && !data.minusParts.length && !data.harmonyText) {
+    return "";
     return (
       '<div class="energy-item programs-card ideal-partner-card ideal-partner-print-card">' +
         '<section class="ideal-partner-print-page ideal-partner-density-center">' +

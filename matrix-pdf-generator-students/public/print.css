@@ -23893,3 +23893,169 @@
     max-width: 148mm !important;
   }
 }
+
+/* ============================================
+   Poznámka o opakující se energii (zdraví, poslání)
+   ve stylu poznámky o opakujícím se programu
+   ============================================ */
+.mo-repeat-note {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-bronze);
+  text-align: center;
+  margin: 10px auto 12px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  max-width: 140mm;
+}
+@media print {
+  .mo-repeat-note {
+    display: block !important;
+    font-family: var(--font-sans) !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: var(--accent-bronze) !important;
+    text-align: center !important;
+    margin: 10px auto 12px !important;
+    padding: 8px 12px !important;
+    border-top: 1px solid var(--line-soft) !important;
+    border-bottom: 1px solid var(--line-soft) !important;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+
+/* Husté stránky také svisle na střed (dříve byly přitisknuté nahoru). */
+@media print {
+  html body section[class*="-density-dense"][class][class] {
+    align-items: center !important;
+  }
+}
+
+/* První stránka karmického ocasu (s nadpisem) také svisle na střed. */
+@media print {
+  html body section.karmic-print-page.karmic-page-title.karmic-page-title.karmic-page-title.karmic-page-title.karmic-page-title.karmic-page-title.karmic-page-title.karmic-page-title {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+  }
+}
+
+/* Místo krátké čárky pod nadpisy malá zlatá tečka. */
+.communication-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-inner-block .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-print-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-section h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.communication-section h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-channel-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-flow-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-flow-print-card .financial-flow-section h4::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-flow-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-flow-section h4::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.financial-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.forecast-energy-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-frame-item h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-chakra-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-frame-item h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-frame-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-print-section-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-recommendation-page .health-recommendation-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.health-print-card .health-subpage-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.ideal-partner-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.ideal-partner-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.ideal-partner-print-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.ideal-partner-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-page-author-start .karmic-subtitle-author::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-section-author .karmic-subtitle::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-subtitle.karmic-subtitle-author::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-tail-card .karmic-subtitle.karmic-subtitle-author::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-tail-card .karmic-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-tail-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-guide-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-guide-print-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-guide-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-scenario-card .strategy-heading::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-scenario-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-scenario-print-card .life-scenario-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.life-scenario-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.matrix-chart-section h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.mo-offer h2.mo-offer-title:after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.mo-op-heading::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.mo-toc-heading::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-intro h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-main-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-print-card .forecast-energy-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-print-card .period-forecast-main-title h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-print-card .period-forecast-main-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.period-forecast-print-card .period-forecast-period-title .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-quality-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-quality-card .quality-name::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-quality-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card .personal-main-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card .personal-quality-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card .personal-quality-main-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card .quality-name::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card > .communication-inner-block .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card > .communication-inner-block .program-title::before { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card > h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card > h2:first-child::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.personal-section-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.program-print-title-block h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.program-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.programs-full-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.programs-print-card .program-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.programs-print-card .programs-main-title-inner h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.purpose-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.purpose-print-section .purpose-card h3::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.purpose-print-section h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.purpose-section h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.reading-section.how-to-work .how-heading h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.relationship-card.relationship-intro h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.relationship-print-card .relationship-print-title h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .financial-flow-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .ideal-partner-print-card .program-title::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .relationship-print-card .relationship-intro h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .relationship-print-card .relationship-print-title h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .relationship-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .sexuality-program-card .sexuality-main-title-inner h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.report-wrapper .sexuality-program-card .sexuality-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.sexuality-print-card .sexuality-main-title-inner h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.sexuality-print-card .sexuality-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.sexuality-print-title-block::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.talents-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.talents-print-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+{ width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+.karmic-subtitle.karmic-subtitle-author::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+body.explanation-pdf-body .explanation-intro-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+body.explanation-pdf-body .explanation-main-energies-section > h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+body.explanation-pdf-body .explanation-structure-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+body.explanation-pdf-body .explanation-therapy-card h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+body.explanation-pdf-body .personal-answer-page h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+section.mo-opener h2.mo-op-heading::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+section.reading-section.how-to-work .how-heading h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+section.reading-section.how-to-work h2::after { width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important; opacity: 1 !important; }
+html body .report-wrapper .program-print-title-block.program-print-title-block.program-print-title-block::after,
+html body .report-wrapper .life-scenario-print-title-block.life-scenario-print-title-block.life-scenario-print-title-block::after,
+html body .report-wrapper .ideal-partner-print-inner.ideal-partner-print-inner.ideal-partner-print-inner h2::after {
+  width: 5px !important; height: 5px !important; min-height: 5px !important; border-radius: 50% !important;
+}
+html body .report-wrapper .karmic-title-block.karmic-title-block.karmic-title-block h2::after {
+  display: none !important;
+}

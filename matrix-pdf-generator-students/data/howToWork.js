@@ -7,11 +7,11 @@ const HOW_TO_WORK_STEPS = [
   {
     number: 2,
     title: "Vezměte si papír a tužku.",
-    text: "U každého bodu si všímejte, nakolik se Vás týká v negativním projevu, a zkuste si ohodnotit od 1 do 10, jak silně cítíte negativní vliv dané zóny. Zapisujte si pouze to, co Vás skutečně oslabuje, omezuje nebo se ve Vašem životě opakuje."
+    text: "U každého bodu si všímejte, nakolik se Vás týká jeho negativní projev, a zkuste na stupnici od 1 do 10 ohodnotit, jak silně cítíte negativní vliv dané zóny. Zapisujte si pouze to, co Vás skutečně oslabuje, omezuje nebo se ve Vašem životě opakuje."
   },
   {
     number: 3,
-    title: "Co s Vámi nerezonuje, to nyní neberte do práce.",
+    title: "Co s Vámi nerezonuje, tím se nyní nezabývejte.",
     text: "Vyberte si jen 1 až 2 hlavní oblasti, kterým se chcete věnovat jako prvním. Není potřeba uchopit vše najednou."
   }
 ];

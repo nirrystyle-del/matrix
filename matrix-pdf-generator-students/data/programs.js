@@ -373,14 +373,14 @@ const PROGRAM_SECTION_GROUPS = {
     "Silné stránky",
     "Vaše silné stránky",
     "Silné stránky programu",
-    "Silné stránky této programy",
+    "Silné stránky tohoto programu",
     "Silné stránky této kombinace"
   ],
 
   problems: [
     "Možné problémy",
     "Možné problémy programu",
-    "Možné problémy této programy",
+    "Možné problémy tohoto programu",
     "Možné problémy této kombinace",
     "Stinná stránka",
     "Stinná stránka programu",
@@ -390,7 +390,7 @@ const PROGRAM_SECTION_GROUPS = {
   recommendations: [
     "Doporučení",
     "Doporučení programu",
-    "Doporučení této programy",
+    "Doporučení tohoto programu",
     "Doporučení této kombinace",
     "Doporučení a úkoly",
     "Úkoly",
@@ -965,7 +965,8 @@ function groupFoundPrograms(foundPrograms) {
   const grouped = {};
 
   foundPrograms.forEach(function(item) {
-    const groupKey = item.name + "|" + item.combination;
+    // Programy se stejným názvem a stejným textem (např. Vězeňský program 22-4-8 a 22-4-9) se ukážou jen jednou
+    const groupKey = item.name + "|" + (item.text || item.combination);
 
     if (!grouped[groupKey]) {
       grouped[groupKey] = {
@@ -978,6 +979,9 @@ function groupFoundPrograms(foundPrograms) {
       };
     }
 
+    if (grouped[groupKey].combination.split(" / ").indexOf(item.combination) === -1) {
+      grouped[groupKey].combination += " / " + item.combination;
+    }
     grouped[groupKey].zones.push(item.zone);
     grouped[groupKey].foundSegments.push(item.foundSegment);
   });
