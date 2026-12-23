@@ -72,7 +72,7 @@
       });
     });
     var st = doc.createElement("style");
-    st.textContent = css;
+    st.textContent = css + "*{font-variant-ligatures:none}";
     doc.head.appendChild(st);
     return Promise.all(["300", "400", "500", "600"].map(function (w) {
       return Promise.all([
@@ -308,7 +308,7 @@
         var known = Array.from(up).every(function (ch) { return fk.hasGlyphForCodePoint(ch.codePointAt(0)); });
         if (!known) return picture(up, rect, c, size, alpha);
         var spacing = parseFloat(c.letterSpacing) * zoom || 0;
-        var run = fk.layout(up, spacing ? { liga: false, clig: false } : undefined);
+        var run = fk.layout(up, { liga: false, clig: false });
         var upm = fk.unitsPerEm;
         var base = rect.top + rect.height * fk.ascent / (fk.ascent - fk.descent);
         var parts = [];
