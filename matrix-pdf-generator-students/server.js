@@ -24,7 +24,7 @@ const { renderHealthHTML } = require("./data/health");
 const { addNavigation } = require("./data/navigation");
 const { findDestPages } = require("./data/pdfPages");
 const { measureAndFit, injectFit } = require("./data/fitPages");
-const { addClientPages, renderPrintAllHTML } = require("./data/clientPages");
+const { addClientPages, renderDownloadAllHTML } = require("./data/clientPages");
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 // Na online serveru není prohlížeč pro PDF, tam se vše dopočítá v prohlížeči uživatelky.
@@ -402,7 +402,7 @@ async function handleAllFiles(req, res) {
   }
 
   if (!(await canMakePdf())) {
-    return res.send(renderPrintAllHTML(base, jobs, hasExplanation));
+    return res.send(renderDownloadAllHTML(base, jobs, cleanName, hasExplanation));
   }
 
   const folder = path.join(desktopFolder(), cleanName);

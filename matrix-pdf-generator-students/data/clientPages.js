@@ -90,8 +90,8 @@ function escapeAttr(value) {
     .replace(/"/g, "&quot;");
 }
 
-// Stránka, která připraví všechny soubory a postupně je nabídne k uložení do PDF.
-function renderPrintAllHTML(base, jobs, hasExplanation) {
+// Stránka, která vytvoří všechny soubory v prohlížeči a uloží je najednou ve složce se jménem klienta.
+function renderDownloadAllHTML(base, jobs, folderName, hasExplanation) {
   const items = jobs.map(function (job, i) {
     const fields = Object.assign({}, base, { outputType: job.outputType === "mainpdf" ? "main" : "explanation" });
     if (job.printMode) fields.printMode = job.printMode;
@@ -99,24 +99,22 @@ function renderPrintAllHTML(base, jobs, hasExplanation) {
       return '<input type="hidden" name="' + key + '" value="' + escapeAttr(fields[key]) + '">';
     }).join("");
     return `
-      <li>
+      <li data-file="${escapeAttr(job.file)}">
         <span>${escapeAttr(job.file)}</span>
-        <button type="button" data-i="${i}" data-title="${escapeAttr(job.file.replace(/\.pdf$/, ""))}" disabled>Uložit</button>
+        <button type="button" disabled>Čeká</button>
         <form method="POST" action="/generate" target="soubor${i}">${inputs}</form>
       </li>`;
-  }).join("");
-  const frames = jobs.map(function (job, i) {
-    return '<iframe name="soubor' + i + '" id="soubor' + i + '"></iframe>';
   }).join("");
 
   return `<!DOCTYPE html>
 <html lang="cs">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Soubory pro klienta</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #080418; color: #fff; padding: 40px 16px; margin: 0; }
-    .box { max-width: 720px; margin: 0 auto; background: #fff; color: #120030; padding: 28px; border-radius: 16px; line-height: 1.6; }
+    body { font-family: Arial, sans-serif; background: #080418; color: #fff; padding: 40px 16px; margin: 0; overflow-x: hidden; }
+    .box { max-width: 720px; margin: 0 auto; background: #fff; color: #120030; padding: 28px; border-radius: 16px; line-height: 1.6; box-sizing: border-box; }
     h1 { margin-top: 0; color: #910072; }
     ul { list-style: none; padding: 0; }
     li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid #eadcf0; }
@@ -128,70 +126,91 @@ function renderPrintAllHTML(base, jobs, hasExplanation) {
   </style>
 </head>
 <body>
-  <div class="box">
+  <div class="box" data-folder="${escapeAttr(folderName)}">
     <h1>Soubory pro klienta</h1>
-    <p id="stav">Připravuji soubory, chvíli počkejte.</p>
-    <button type="button" id="vse" disabled>Uložit všechny soubory</button>
+    <p id="stav">Připravuji soubory, nechte prosím tuto stránku otevřenou.</p>
+    <button type="button" id="vse" disabled>Stáhnout složku znovu</button>
     <ul>${items}</ul>
-    <p>Okno pro uložení se otevře postupně pro každý soubor. Jako cíl zvolte <b>Uložit jako PDF</b> a v části Další nastavení zapněte <b>Grafika na pozadí</b>. Název souboru je už vyplněný, při prvním ukládání si vytvořte složku se jménem klienta.</p>
+    <p>Všechny soubory se stáhnou najednou jako <b>${escapeAttr(folderName)}.zip</b>. Po otevření z něj vznikne složka se jménem klienta.</p>
     ${hasExplanation ? "" : "<p>Soubor s vysvětlením nemá žádné bloky, proto se připravil jen rozbor.</p>"}
   </div>
-  ${frames}
+  <script src="/pdf/pdf-lib.min.js"></script>
+  <script src="/pdf/fontkit.min.js"></script>
+  <script src="/pdf/fflate.min.js"></script>
+  <script src="/pdf/export.js"></script>
   <script>
     (function () {
-      var buttons = Array.prototype.slice.call(document.querySelectorAll("li button"));
-      var all = document.getElementById("vse");
+      var rows = Array.prototype.slice.call(document.querySelectorAll("li"));
       var state = document.getElementById("stav");
-      var pageTitle = document.title;
+      var all = document.getElementById("vse");
+      var folder = document.querySelector(".box").getAttribute("data-folder");
+      var done = [];
 
-      function frame(i) { return document.getElementById("soubor" + i); }
-
-      function save(i) {
-        var win = frame(i).contentWindow;
-        document.title = buttons[i].getAttribute("data-title");
-        win.focus();
-        win.print();
-        document.title = pageTitle;
-        buttons[i].textContent = "Uložit znovu";
+      function download(bytes, name, type) {
+        var url = URL.createObjectURL(new Blob([bytes], { type: type }));
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
       }
 
-      function prepare(i) {
-        if (i >= buttons.length) {
-          state.textContent = "Soubory jsou připravené.";
+      function downloadAll() {
+        var files = {};
+        done.forEach(function (d) { files[folder + "/" + d.name] = [d.bytes, { level: 0 }]; });
+        download(fflate.zipSync(files), folder + ".zip", "application/zip");
+      }
+
+      function load(i) {
+        return new Promise(function (ok, no) {
+          var frame = document.createElement("iframe");
+          frame.name = "soubor" + i;
+          document.body.appendChild(frame);
+          rows[i].querySelector("form").submit();
+          var started = Date.now();
+          (function wait() {
+            var ready = false;
+            try { ready = frame.contentWindow.rozborPripraven === true; } catch (e) {}
+            if (ready) ok(frame);
+            else if (Date.now() - started > 120000) no(new Error("Rozbor se nenačetl"));
+            else setTimeout(wait, 150);
+          })();
+        });
+      }
+
+      function make(i) {
+        var button = rows[i].querySelector("button");
+        var name = rows[i].getAttribute("data-file");
+        button.textContent = "Připravuji…";
+        state.textContent = "Připravuji soubor " + (i + 1) + " z " + rows.length + ", nechte prosím tuto stránku otevřenou.";
+        return load(i).then(function (frame) {
+          return RozborPdf.makePdf(frame, name.replace(/\.pdf$/, "")).then(function (bytes) {
+            frame.remove();
+            done.push({ name: name, bytes: bytes });
+            button.textContent = "Stáhnout";
+            button.disabled = false;
+            button.addEventListener("click", function () { download(bytes, name, "application/pdf"); });
+          });
+        });
+      }
+
+      rows.reduce(function (chain, row, i) { return chain.then(function () { return make(i); }); }, Promise.resolve())
+        .then(function () {
+          downloadAll();
           all.disabled = false;
-          return;
-        }
-        buttons[i].parentNode.querySelector("form").submit();
-        var started = Date.now();
-        (function wait() {
-          var ready = false;
-          try { ready = frame(i).contentWindow.rozborPripraven === true; } catch (e) {}
-          if (ready) {
-            buttons[i].disabled = false;
-            prepare(i + 1);
-          } else if (Date.now() - started > 120000) {
-            state.textContent = "Soubor se nepodařilo připravit. Obnovte stránku a zkuste to znovu.";
-          } else {
-            setTimeout(wait, 200);
-          }
-        })();
-      }
-
-      buttons.forEach(function (b, i) { b.addEventListener("click", function () { save(i); }); });
-      all.addEventListener("click", function () {
-        var i = 0;
-        (function next() {
-          if (i >= buttons.length) return;
-          save(i);
-          i += 1;
-          setTimeout(next, 600);
-        })();
-      });
-      prepare(0);
+          all.addEventListener("click", downloadAll);
+          state.textContent = "Hotovo. Soubory najdete ve složce Stažené soubory.";
+        })
+        .catch(function (e) {
+          console.error(e);
+          state.textContent = "Soubory se nepodařilo připravit. Obnovte stránku a zkuste to znovu.";
+        });
     })();
   </script>
 </body>
 </html>`;
 }
 
-module.exports = { addClientPages, renderPrintAllHTML };
+module.exports = { addClientPages, renderDownloadAllHTML };

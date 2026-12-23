@@ -71,6 +71,11 @@
 
     button.small { padding: 7px 11px; font-size: 13px; }
 
+    .clients { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .clients select { flex: 1 1 260px; min-width: 0; width: auto; margin: 0; }
+    .clients button { width: auto; margin: 0; }
+    #clientStatus.error { color: #c00000; font-weight: bold; }
+
     .main-buttons { display: grid; gap: 12px; margin-top: 22px; }
     .main-buttons button { width: 100%; }
 
@@ -134,6 +139,14 @@
     <div class="box">
       <h1>Generátor rozboru</h1>
 
+      <label for="clientList">Uložení klienti</label>
+      <div class="clients">
+        <select id="clientList"></select>
+        <button type="button" class="small" id="clientNew">Nový klient</button>
+        <button type="button" class="secondary small" id="clientDelete">Smazat</button>
+      </div>
+      <p class="hint" id="clientStatus">Vyplněné údaje a texty se průběžně ukládají v tomto prohlížeči.</p>
+
       <label>Jméno</label>
       <input name="name" placeholder="Zadejte jméno" />
 
@@ -159,18 +172,18 @@
         <button type="submit" name="outputType" value="explanation" class="secondary">Sestavit soubor s vysvětlením</button>
         <button type="submit" name="outputType" value="all4">Stáhnout všechny 4 soubory do složky klienta</button>
       </div>
-      <p class="hint">Poslední tlačítko připraví barevný a černobílý rozbor a barevné a černobílé vysvětlení. V programu na počítači se uloží samy na plochu do složky se jménem klienta. V online verzi je uložíte postupně přes okno tisku.</p>
+      <p class="hint">Poslední tlačítko připraví barevný a černobílý rozbor a barevné a černobílé vysvětlení. V programu na počítači se uloží samy na plochu do složky se jménem klienta. V online verzi se stáhnou najednou jako složka v souboru ZIP.</p>
     </div>
 
     <div class="box">
       <h2>Soubor s vysvětlením</h2>
-      <p class="hint">Nepovinný doplňkový soubor pro klienta. Přidejte si libovolné bloky, každý má svůj nadpis a text. Text můžete zvýraznit tučně, kurzívou, přidat podnadpis nebo seznam. Každý blok začíná na nové stránce. Rozepsaný text se drží v tomto prohlížeči, pro dalšího klienta ho smažete tlačítkem dole.</p>
+      <p class="hint">Nepovinný doplňkový soubor pro klienta. Přidejte si libovolné bloky, každý má svůj nadpis a text. Text můžete zvýraznit tučně, kurzívou, přidat podnadpis nebo seznam. Každý blok začíná na nové stránce. Text se ukládá ke klientovi, kterého máte právě otevřeného. Pro dalšího klienta klikněte nahoře na „Nový klient“.</p>
 
       <div id="sections"></div>
 
       <div class="row-actions">
         <button type="button" class="secondary small" id="addSection">+ Přidat blok</button>
-        <button type="button" class="secondary small" id="clearSections">Smazat bloky (nový klient)</button>
+        <button type="button" class="secondary small" id="clearSections">Smazat bloky</button>
       </div>
     </div>
 
@@ -217,7 +230,7 @@
     }
 
     function saveDraft() {
-      storageSet(DRAFT_KEY, JSON.stringify(collectSections()));
+      saveClientSoon();
     }
 
     function renumber() {
@@ -305,15 +318,175 @@
     document.getElementById("clearSections").addEventListener("click", function() {
       if (!confirm("Opravdu smazat všechny bloky souboru s vysvětlením?")) return;
       sectionsEl.innerHTML = "";
-      storageRemove(DRAFT_KEY);
       addSection();
+      saveClient();
     });
 
-    (function initSections() {
-      var draft = [];
-      try { draft = JSON.parse(storageGet(DRAFT_KEY) || "[]"); } catch (e) { draft = []; }
-      if (Array.isArray(draft) && draft.length) draft.forEach(addSection);
-      else addSection();
+    // ===== Uložení klienti =====
+    var CLIENT_PREFIX = "rozborKlient:";
+    var CLIENT_TAB = "rozborKlientOtevreny";
+    var clientForm = document.getElementById("genForm");
+    var clientList = document.getElementById("clientList");
+    var clientStatus = document.getElementById("clientStatus");
+    var clientId = null;
+    var clientSaved = "";
+    var clientTimer = null;
+
+    function newClientId() {
+      return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    }
+
+    function readClient() {
+      return {
+        name: clientForm.elements.name.value,
+        birthDate: clientForm.elements.birthDate.value,
+        gender: clientForm.elements.gender.value,
+        printMode: clientForm.elements.printMode.checked,
+        sections: collectSections()
+      };
+    }
+
+    function writeClient(d) {
+      clientForm.elements.name.value = d.name || "";
+      clientForm.elements.birthDate.value = d.birthDate || "";
+      clientForm.elements.gender.value = d.gender || "female";
+      clientForm.elements.printMode.checked = !!d.printMode;
+      sectionsEl.innerHTML = "";
+      var sections = Array.isArray(d.sections) && d.sections.length ? d.sections : [{ title: "", html: "" }];
+      sections.forEach(function(s) { addSection(s); });
+    }
+
+    function isEmptyClient(d) {
+      return !d.name.trim() && !d.birthDate.trim() && d.sections.every(function(s) {
+        return !s.title.trim() && !s.html.replace(/<[^>]*>|&nbsp;/g, "").trim();
+      });
+    }
+
+    function loadClient(id) {
+      try { return JSON.parse(storageGet(CLIENT_PREFIX + id)); } catch (e) { return null; }
+    }
+
+    function allClients() {
+      var out = [];
+      try {
+        for (var i = 0; i < localStorage.length; i++) {
+          var key = localStorage.key(i);
+          if (key.indexOf(CLIENT_PREFIX) !== 0) continue;
+          var d = loadClient(key.slice(CLIENT_PREFIX.length));
+          if (d) out.push({ id: key.slice(CLIENT_PREFIX.length), data: d });
+        }
+      } catch (e) {}
+      return out.sort(function(a, b) { return b.data.savedAt - a.data.savedAt; });
+    }
+
+    function refreshClients() {
+      var clients = allClients();
+      clientList.textContent = "";
+      clientList.add(new Option(clients.length ? "Prázdný formulář (nový klient)" : "Zatím nikdo uložený", ""));
+      clients.forEach(function(c) {
+        var born = (c.data.birthDate || "").trim();
+        clientList.add(new Option(((c.data.name || "").trim() || "Bez jména") + (born ? ", " + born : ""), c.id));
+      });
+      clientList.value = loadClient(clientId) ? clientId : "";
+    }
+
+    function setClient(id) {
+      clientId = id;
+      try { sessionStorage.setItem(CLIENT_TAB, id); } catch (e) {}
+    }
+
+    function clientMessage(text, isError) {
+      clientStatus.textContent = text;
+      clientStatus.className = "hint" + (isError ? " error" : "");
+    }
+
+    function saveClient() {
+      clearTimeout(clientTimer);
+      var d = readClient();
+      var snapshot = JSON.stringify(d);
+      if (snapshot === clientSaved || (isEmptyClient(d) && !loadClient(clientId))) return;
+      d.savedAt = Date.now();
+      try {
+        localStorage.setItem(CLIENT_PREFIX + clientId, JSON.stringify(d));
+      } catch (e) {
+        clientMessage("Pozor, údaje se nepodařilo uložit. Smažte některé staré klienty nebo zkontrolujte, že nejste v anonymním okně.", true);
+        return;
+      }
+      clientSaved = snapshot;
+      clientMessage("Uloženo v tomto prohlížeči.");
+      refreshClients();
+    }
+
+    function saveClientSoon() {
+      clearTimeout(clientTimer);
+      clientTimer = setTimeout(saveClient, 400);
+    }
+
+    function openClient(id) {
+      var d = loadClient(id);
+      if (!d) return;
+      setClient(id);
+      writeClient(d);
+      clientSaved = JSON.stringify(readClient());
+      clientMessage("Otevřený klient: " + ((d.name || "").trim() || "Bez jména") + ". Změny se ukládají samy.");
+      refreshClients();
+    }
+
+    function emptyClient(message) {
+      setClient(newClientId());
+      writeClient({});
+      clientSaved = JSON.stringify(readClient());
+      clientMessage(message);
+      refreshClients();
+    }
+
+    clientList.addEventListener("change", function(e) {
+      e.stopPropagation();
+      var id = clientList.value;
+      saveClient();
+      if (id) openClient(id);
+      else emptyClient("Prázdný formulář pro nového klienta.");
+    });
+    clientList.addEventListener("input", function(e) { e.stopPropagation(); });
+
+    document.getElementById("clientNew").addEventListener("click", function() {
+      saveClient();
+      emptyClient("Prázdný formulář pro nového klienta.");
+      clientForm.elements.name.focus();
+    });
+
+    document.getElementById("clientDelete").addEventListener("click", function() {
+      var d = loadClient(clientId);
+      if (!d) return;
+      if (!confirm("Opravdu smazat uloženého klienta (" + ((d.name || "").trim() || "bez jména") + ")?")) return;
+      clearTimeout(clientTimer);
+      storageRemove(CLIENT_PREFIX + clientId);
+      emptyClient("Klient je smazaný.");
+    });
+
+    ["name", "birthDate", "gender", "printMode"].forEach(function(field) {
+      clientForm.elements[field].addEventListener("input", saveClientSoon);
+      clientForm.elements[field].addEventListener("change", saveClientSoon);
+    });
+    clientForm.addEventListener("submit", saveClient);
+    window.addEventListener("pagehide", saveClient);
+    document.addEventListener("visibilitychange", function() {
+      if (document.visibilityState === "hidden") saveClient();
+    });
+    window.addEventListener("storage", refreshClients);
+
+    (function initClients() {
+      var stored = null;
+      try { stored = sessionStorage.getItem(CLIENT_TAB); } catch (e) {}
+      if (stored && loadClient(stored)) return openClient(stored);
+      setClient(newClientId());
+      var old = [];
+      try { old = JSON.parse(storageGet(DRAFT_KEY) || "[]"); } catch (e) { old = []; }
+      writeClient({ sections: Array.isArray(old) ? old : [] });
+      if (isEmptyClient(readClient())) clientSaved = JSON.stringify(readClient());
+      else saveClient();
+      storageRemove(DRAFT_KEY);
+      refreshClients();
     })();
 
     document.getElementById("genForm").addEventListener("submit", function() {
