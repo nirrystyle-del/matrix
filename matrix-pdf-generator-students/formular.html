@@ -152,13 +152,14 @@
       </label>
 
       <input type="hidden" name="explanationSections" id="explanationSections" />
+      <input type="hidden" name="firstPage" id="firstPage" />
 
       <div class="main-buttons">
         <button type="submit" name="outputType" value="main">Sestavit rozbor</button>
         <button type="submit" name="outputType" value="explanation" class="secondary">Sestavit soubor s vysvětlením</button>
         <button type="submit" name="outputType" value="all4">Stáhnout všechny 4 soubory do složky klienta</button>
       </div>
-      <p class="hint">Poslední tlačítko uloží na plochu do složky se jménem klienta barevný a černobílý rozbor a barevné a černobílé vysvětlení jako hotová PDF. Chvíli to trvá, složka se potom sama otevře.</p>
+      <p class="hint">Poslední tlačítko připraví barevný a černobílý rozbor a barevné a černobílé vysvětlení. V programu na počítači se uloží samy na plochu do složky se jménem klienta. V online verzi je uložíte postupně přes okno tisku.</p>
     </div>
 
     <div class="box">
@@ -317,9 +318,12 @@
 
     document.getElementById("genForm").addEventListener("submit", function() {
       document.getElementById("explanationSections").value = JSON.stringify(collectSections());
+      document.getElementById("firstPage").value = fpOnline ? (storageGet(FP_KEY) || "") : "";
     });
 
     // ===== První strana =====
+    var FP_KEY = "rozborPrvniStrana";
+    var fpOnline = false;
     var fpStepsEl = document.getElementById("fpSteps");
     var fpStatus = document.getElementById("fpStatus");
 
@@ -386,6 +390,7 @@
         .then(function(r) { return r.json(); })
         .then(function(data) {
           if (!data.ok) throw new Error(data.error || "Chyba");
+          if (fpOnline) storageSet(FP_KEY, JSON.stringify(data.settings));
           setStatus("Uloženo ✓");
         })
         .catch(function(e) { setStatus("Nepodařilo se uložit: " + e.message, true); });
@@ -396,6 +401,7 @@
       fetch("/api/first-page/reset", { method: "POST" })
         .then(function(r) { return r.json(); })
         .then(function(data) {
+          if (fpOnline) storageRemove(FP_KEY);
           fillFirstPage(data.settings);
           setStatus("Původní text vrácen ✓");
         })
@@ -404,7 +410,14 @@
 
     fetch("/api/first-page")
       .then(function(r) { return r.json(); })
-      .then(function(data) { fillFirstPage(data.settings); })
+      .then(function(data) {
+        fpOnline = data.online === true;
+        var own = null;
+        if (fpOnline) {
+          try { own = JSON.parse(storageGet(FP_KEY) || "null"); } catch (e) { own = null; }
+        }
+        fillFirstPage(own && Array.isArray(own.steps) ? own : data.settings);
+      })
       .catch(function() { setStatus("Nastavení se nepodařilo načíst.", true); });
   </script>
 </body>

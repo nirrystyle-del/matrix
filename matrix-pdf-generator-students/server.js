@@ -24,8 +24,11 @@ const { renderHealthHTML } = require("./data/health");
 const { addNavigation } = require("./data/navigation");
 const { findDestPages } = require("./data/pdfPages");
 const { measureAndFit, injectFit } = require("./data/fitPages");
+const { addClientPages, renderPrintAllHTML } = require("./data/clientPages");
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
+// Na online serveru není prohlížeč pro PDF, tam se vše dopočítá v prohlížeči uživatelky.
+const ONLINE = Boolean(process.env.RENDER);
 
 app.use(express.json({
   limit: '50mb'
@@ -48,8 +51,8 @@ function loadFirstPage() {
   return getDefaultHowToWork();
 }
 
-function saveFirstPage(data) {
-  const clean = {
+function cleanFirstPage(data) {
+  return {
     heading: String((data && data.heading) || "").slice(0, 300),
     steps: (Array.isArray(data && data.steps) ? data.steps : []).slice(0, 20).map(function(step) {
       return {
@@ -58,16 +61,32 @@ function saveFirstPage(data) {
       };
     })
   };
+}
+
+// Online verzi používá víc lidí, proto si první stranu drží prohlížeč každé uživatelky zvlášť.
+function firstPageFor(body) {
+  if (!ONLINE) return loadFirstPage();
+  try {
+    const data = JSON.parse(body.firstPage);
+    if (data && Array.isArray(data.steps)) return cleanFirstPage(data);
+  } catch (e) {}
+  return getDefaultHowToWork();
+}
+
+function saveFirstPage(data) {
+  const clean = cleanFirstPage(data);
   fs.mkdirSync(SETTINGS_DIR, { recursive: true });
   fs.writeFileSync(FIRST_PAGE_FILE, JSON.stringify(clean, null, 2), "utf8");
   return clean;
 }
 
 app.get("/api/first-page", function (req, res) {
+  if (ONLINE) return res.json({ online: true, settings: getDefaultHowToWork(), defaults: getDefaultHowToWork() });
   res.json({ settings: loadFirstPage(), defaults: getDefaultHowToWork() });
 });
 
 app.post("/api/first-page", function (req, res) {
+  if (ONLINE) return res.json({ ok: true, settings: cleanFirstPage(req.body) });
   try {
     res.json({ ok: true, settings: saveFirstPage(req.body) });
   } catch (e) {
@@ -128,12 +147,12 @@ const filePrefix = printMode === "bw" ? "TISK - " : "";
         return res.status(500).send("Vysvětlení se nepodařilo uložit jako PDF.");
       }
     }
-    return res.send(explanationDoc);
+    return res.send(addClientPages(explanationDoc));
   }
 
   const matrix = calculateMatrix(birthDate);
   const matrixChartHTML = renderMatrixChartHTML(matrix);
-   const coverHTML = renderCoverHTML({ name, birthDate, gender, readingType, matrixChartHTML });  const howToWorkHTML = renderHowToWorkHTML(loadFirstPage());
+   const coverHTML = renderCoverHTML({ name, birthDate, gender, readingType, matrixChartHTML });  const howToWorkHTML = renderHowToWorkHTML(firstPageFor(req.body));
   const karmicTailHTML = renderKarmicTailHTML(matrix);
   const communicationItems = findCommunication(matrix, gender);
 const communicationHTML = renderCommunicationHTML(communicationItems, matrix);
@@ -229,14 +248,26 @@ ${personalBlockHTML}
     }
     return res.send(built.html);
   } catch (err) {
-    console.error("Obsah se nepodařilo dopočítat:", err && err.message);
+    if (!ONLINE) console.error("Obsah se nepodařilo dopočítat:", err && err.message);
     if (outputType === "mainpdf") return res.status(500).send("Rozbor se nepodařilo uložit jako PDF.");
-    return res.send(addNavigation(mainHtml, null));
+    return res.send(addClientPages(addNavigation(mainHtml, null)));
   }
 });
 
 // Prohlížeč na pozadí: nejdřív Google Chrome, potom Microsoft Edge, nakonec vestavěný Chromium.
+async function canMakePdf() {
+  if (ONLINE) return false;
+  try {
+    const browser = await launchBrowser();
+    await browser.close();
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
 async function launchBrowser() {
+  if (ONLINE) throw new Error("Online verze nemá prohlížeč na pozadí.");
   const { chromium } = require("playwright");
   const tries = [{ channel: "chrome" }, { channel: "msedge" }, {}];
   let lastError = null;
@@ -348,7 +379,8 @@ async function handleAllFiles(req, res) {
     name: req.body.name || "",
     birthDate: req.body.birthDate || "",
     gender: req.body.gender || "female",
-    explanationSections: req.body.explanationSections || "[]"
+    explanationSections: req.body.explanationSections || "[]",
+    firstPage: req.body.firstPage || ""
   };
   const cleanName = String(base.name || "klient").trim().replace(/[\\/:*?"<>|]/g, "").replace(/\s+/g, " ") || "klient";
 
@@ -367,6 +399,10 @@ async function handleAllFiles(req, res) {
   if (hasExplanation) {
     jobs.push({ file: "Vysvětlení rozboru - " + cleanName + ".pdf", outputType: "explanationpdf", printMode: "" });
     jobs.push({ file: "TISK - Vysvětlení rozboru - " + cleanName + ".pdf", outputType: "explanationpdf", printMode: "bw" });
+  }
+
+  if (!(await canMakePdf())) {
+    return res.send(renderPrintAllHTML(base, jobs, hasExplanation));
   }
 
   const folder = path.join(desktopFolder(), cleanName);
