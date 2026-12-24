@@ -102,7 +102,7 @@ const INTROS = {
   ],
   "kap-sexualita": [
     "Program sexuality ukazuje, jak se Vaše energie projevuje v blízkosti, v těle, v touze a v intimitě. Je to velmi osobní téma, proto doporučuji číst tuto část v klidu a jen pro sebe.",
-    "Může se stát, že se Vás něco dotkne nebo Vám bude nepříjemné to číst. To je v pořádku, většinou se nás nejvíc dotýká právě to, co je pro nás teď aktuální. Všímejte si hlavně negativních projevů a zkuste je poznat ve svých vztazích, i v těch minulých. Intimita se podle mě velmi rychle mění, když člověk začne mluvit o svých potřebách nahlas, nejdřív sám se sebou a potom i s partnerem.",
+    "Může se stát, že se Vás něco dotkne nebo Vám bude nepříjemné to číst. To je v pořádku, většinou se nás nejvíc dotýká právě to, co je pro nás teď aktuální. Všímejte si hlavně negativních projevů a zkuste je poznat ve svých vztazích, i v těch minulých. Intimita se podle mě velmi rychle mění, když člověk začne mluvit o svých potřebách nahlas, nejdřív sám se sebou a potom i ve vztahu.",
     "Program může popisovat velkou vášeň a touhu, a u Vás se přitom projevuje nezájmem, únavou nebo tím, že intimitu odkládáte a vyhýbáte se jí. Velmi často je to stejná energie, která se jen zablokovala, protože pro ni ve vztahu nebo v životě nebylo místo."
   ],
   "kap-poslani": [
@@ -121,14 +121,14 @@ const INTROS = {
     "V seznamu se možná píše o plýtvání a utrácení, a Vy naopak šetříte každou korunu. I přehnané šetření a strach utratit tok peněz blokují. Peníze potřebují pohyb, a když je člověk drží ze strachu, tok se zastaví úplně stejně."
   ],
   "kap-vztahovy-kanal": [
-    "Vztahový kanál ukazuje, jaký partner je pro Vás přirozený, jaké vztahy Vám dávají oporu a co je pro Vás ve vztahu nejdůležitější. Vztahy podle mě ovlivňujeme v první řadě sami sebou, svým vnitřním světem, a partner je do určité míry naším zrcadlem.",
-    "Proto tuto část čtěte dvakrát. Poprvé jako popis partnera, který k Vám sedí, a podruhé jako zrcadlo toho, co do vztahu přinášíte Vy sami. Potom si to porovnejte se svými dosavadními vztahy. Pokud se v nich opakují stejné potíže, je to téma, na kterém je dobré začít pracovat nejdřív u sebe, a teprve potom řešit partnera.",
-    "Může se stát, že je popsaný klidný, rodinný a spolehlivý partner, a Vás celý život přitahují nestálí a nedostupní lidé. Může to ukazovat, že zatím volíte podle starých zranění a Váš přirozený partner na Vás teprve čeká, až budete připraveni pustit ho k sobě."
+    "Vztahový kanál ukazuje, jaký člověk je pro Vás ve vztahu přirozený, jaké vztahy Vám dávají oporu a co je pro Vás ve vztahu nejdůležitější. Vztahy podle mě ovlivňujeme v první řadě sami sebou, svým vnitřním světem, a člověk vedle nás je do určité míry naším zrcadlem.",
+    "Proto tuto část čtěte dvakrát. Poprvé jako popis člověka, který k Vám sedí, a podruhé jako zrcadlo toho, co do vztahu přinášíte Vy sami. Potom si to porovnejte se svými dosavadními vztahy. Pokud se v nich opakují stejné potíže, je to téma, na kterém je dobré začít pracovat nejdřív u sebe, a teprve potom řešit toho druhého.",
+    "Může se stát, že je popsaný klidný, rodinný a spolehlivý člověk, a Vás celý život přitahují nestálí a nedostupní lidé. Může to ukazovat, že zatím volíte podle starých zranění a ten pravý člověk na Vás teprve čeká, až budete připraveni pustit ho k sobě."
   ],
   "kap-partner": [
-    "Tady najdete, jak se Váš ideální partner projevuje v plusu a jak v mínusu. I ten nejlepší partner má obě strany, stejně jako my, a popis v mínusu Vám ukazuje, co se ve vztahu může dít, když jeden z Vás vypadne ze své síly.",
+    "Tady najdete, jak se člověk, který se k Vám ideálně hodí, projevuje v plusu a jak v mínusu. I ten nejlepší má obě strany, stejně jako my, a popis v mínusu Vám ukazuje, co se ve vztahu může dít, když jeden z Vás vypadne ze své síly.",
     "Při čtení si všímejte, které vlastnosti Vás na lidech přitahují a které Vás naopak zraňují. Často zjistíte, že Vás přitahují lidé, kteří Vám ukazují přesně Vaše citlivá místa. Díky tomu dokážete správného člověka rozpoznat dřív a zároveň lépe porozumíte tomu, kdo už vedle Vás je.",
-    "Partner v plusu může být popsaný jako velkorysý a štědrý, a Vy jste přitom zažili spíš partnery, kteří Vás kontrolovali penězi. Je to stejná energie v mínusu. Hodně záleží i na tom, v jakém stavu jste tehdy byli Vy sami, protože podle toho si partnera vybíráme."
+    "V plusu tam může být popsaný velkorysý a štědrý člověk, a Vy jste přitom zažili spíš vztahy, ve kterých se všechno točilo kolem peněz a kontroly. Je to stejná energie v mínusu. Hodně záleží i na tom, v jakém stavu jste tehdy byli Vy sami, protože podle toho si člověka vedle sebe vybíráme."
   ],
   "kap-pruvodce": [
     "V Průvodci životem najdete rady, které z Vaší matice vyplývají pro každodenní život: jak se rozhodovat, o co pečovat a čemu se raději vyhnout. Je to takové shrnutí celé matice v praktickém jazyce.",
@@ -150,237 +150,237 @@ const INTROS = {
 const KARMA_EXAMPLES = {
   "6-20-14": [
     "Obětovaná duše",
-    "Podle názvu by člověk čekal, že se bude celý život obětovat pro druhé. Přitom se tato karma velmi často projevuje tak, že Vám všechno jde lehce, lidé Vám pomáhají, dveře se otevírají a navenek vypadáte jako šťastný člověk. Uvnitř ale může zůstávat nespokojenost nebo pocit, že něco není dořešené, a právě tam je potřeba se podívat."
+    "Navenek Vám může jít všechno lehce, lidé Vám pomáhají, dveře se otevírají a okolí si myslí, že máte v životě prostě štěstí. Doma potom sedíte a nerozumíte tomu, proč Vás to netěší tak, jak by mělo. Právě tenhle tichý pocit, že něco není dořešené, je místo, kam je u této karmy potřeba se podívat."
   ],
   "21-4-10": [
     "Potlačená duše",
-    "Člověk by čekal někoho tichého, kdo se nechá ovládat a nikdy se neozve. Stejně tak to ale může být obráceně: člověk, který reaguje výbušně na každou drobnost, hned se brání a nenechá se od nikoho omezovat. Za tímhle bojem je pořád stejná stará bolest z potlačení."
+    "Možná se znáte z toho, že stačí jedna drobná poznámka a hned se bráníte, protože Vám přece nikdo nebude říkat, co máte dělat. Okolí v tom vidí tvrdou povahu. Já v tom vidím starou bolest člověka, kterého kdysi někdo velmi silně omezoval a který už to podruhé nechce zažít."
   ],
   "15-20-5": [
     "Rebel",
-    "Člověk by čekal, že bude celý život bojovat s rodiči a porušovat pravidla. Může to ale být i úplně naopak: velmi potlačené dítě, které má s rodiči na první pohled dobrý vztah, ale svoje přání neustále odkládá na později a snaží se přizpůsobit, jen aby rodiče nerozesmutnilo. Vzpoura je tam pořád, jen je schovaná uvnitř."
+    "Rebel může být i velmi potlačené dítě, které má s rodiči na první pohled dobrý vztah, a přitom svoje přání neustále odkládá na později, jen aby rodiče nerozesmutnilo. Dospělý člověk potom třeba volá mamince každý den, na všechno kývne a uvnitř se vzteká. Vzpoura tam je pořád, jen o ní doma nikdo neví."
   ],
   "18-9-9": [
     "Mudrc-kouzelník / Poustevník",
-    "Člověk by čekal samotáře, který sedí doma nad knihami a s nikým se nebaví. Můžete být ale naopak velmi společenští, mít kolem sebe spoustu lidí a být pořád v kontaktu, a přitom nikomu neukážete, co opravdu víte a cítíte. Takový člověk pak bývá sám i uprostřed lidí."
+    "S touto karmou můžete mít kolem sebe spoustu lidí, plný telefon zpráv a každý víkend nějaký program. Když se Vás ale někdo zeptá, co opravdu prožíváte, rychle převedete řeč jinam. Moudrosti máte v sobě hodně a lidé kolem často ani netuší, co všechno víte, protože jste jim to nikdy neřekli."
   ],
   "15-5-8": [
     "Zrada, vášně v rodině",
-    "Člověk by čekal někoho, kdo podvádí, lže a nechá se strhnout vášněmi. Může to ale být i člověk, který je až přehnaně věrný a poctivý, hlídá každé své slovo, a přesto se znovu a znovu ocitá v situacích, kdy ho zradí někdo blízký. Téma cti a věrnosti tam tedy je, jen se ukazuje přes zradu od druhých."
+    "Velmi často tuto karmu mají lidé, kteří si na poctivosti opravdu zakládají, a stejně se jim opakuje, že je zradí někdo blízký. Životní láska, sourozenec nebo kamarád, člověk, kterému věřili jako sobě. Pokud to znáte, téma cti a zrady k Vám přichází přes druhé lidi, abyste se s ním konečně mohli vypořádat."
   ],
   "3-22-19": [
     "Nenarozené dítě",
-    "Podle názvu by člověk čekal, že se karma bude týkat hlavně dětí nebo těhotenství. Velmi často se ale projevuje jinak: dospělý člověk, který navenek všechno zvládá, a přitom v sobě nosí malé dítě, které pořád čeká na mámino objetí a na potvrzení, že je milované. Vztah s matkou může vypadat úplně normálně, a stejně tam něco chybí."
+    "Tahle karma se často ozývá u dospělých, kteří mají práci, rodinu a všechno zvládají, a přitom v sobě nosí malé dítě, které pořád čeká na mámino objetí. S maminkou můžete mít docela normální vztah, voláte si a jezdíte na návštěvy. Potom Vás ale jedna její věta dokáže rozhodit na celý den."
   ],
   "6-17-11": [
     "Ztracený talent",
-    "Člověk by čekal někoho, kdo neví, co umí, a nikdy nic nezkusil. Může to ale být i člověk velmi úspěšný, který pracuje od rána do večera, má výsledky i uznání, a přitom dělá něco, co ho vnitřně vůbec nenaplňuje. Talent pak zůstává schovaný za spoustou práce a výkonů."
+    "Představte si člověka, který pracuje od rána do večera, má výsledky, všichni ho chválí a on večer cítí prázdno. Takhle ztracený talent vypadá velmi často. Talent máte v sobě pořád, jen na něj mezi vším tím výkonem nezbývá čas ani síla."
   ],
   "6-8-20": [
     "Zklamání Rodu",
-    "Člověk by čekal spory s rodinou a přerušené vztahy. Můžete ale mít s rodiči na první pohled krásný vztah, jezdit za nimi, pomáhat jim a dělat všechno pro to, aby byli spokojení. Jenže pořád máte pocit, že si jejich lásku musíte zasloužit, a právě tady karma působí."
+    "Můžete za rodiči jezdit každou neděli, pomáhat jim, kupovat dárky a hlídat, aby byli spokojení. A pak se někde cestou domů přistihnete, že je Vám z toho těžko a máte pocit, že to zase nestačilo. Tato karma se ukazuje právě v tom, že si lásku své rodiny pořád zasluhujete, místo abyste ji jednoduše dostávali."
   ],
   "6-5-17": [
     "Pýcha / Krása",
-    "Podle názvu by člověk čekal někoho pyšného, kdo se povyšuje nad ostatní. Často je to ale přesně obráceně: člověk, který se podceňuje, má pocit, že není dost krásný ani dost dobrý, a bojí se ukázat, co umí. I tady jde pořád o sebehodnotu, jen se projevuje podceňováním."
+    "Pýcha umí být i velmi tichá. Například odmítnete vystoupit, ukázat svou práci nebo si říct o víc peněz, protože ještě nejste dost dobří. Schovává se za tím strach, že Vás lidé neuvidí dokonalé, a celé se to točí kolem Vaší sebehodnoty."
   ],
   "3-7-22": [
     "Vězeň",
-    "Člověk by čekal někoho, kdo je v něčem uvězněný, ve vztahu, v práci nebo v závislosti. Můžete ale působit jako úplně svobodný člověk, který se nikde dlouho nezdrží, cestuje, mění práce i vztahy a nic ho nesvazuje. Často je to útěk před tím, že by se člověk musel na něco opravdu zavázat a nést za to odpovědnost."
+    "Lidé s touto karmou někdy střídají práce, města i vztahy a mají pocit, že jsou úplně svobodní. Jakmile po nich ale někdo chce závazek, třeba společné bydlení nebo smlouvu na delší dobu, začnou se dusit a utíkají. Vězení si v tu chvíli nesou s sebou a pojmenovat ho můžete slovem strach z odpovědnosti."
   ],
   "12-19-7": [
     "Válečník",
-    "Člověk by čekal někoho tvrdého, kdo jde přes mrtvoly a s každým bojuje. Může to ale být i člověk, který se konfliktům vyhýbá za každou cenu, raději ustoupí a svoje ambice potlačí, protože se bojí vlastní síly. Bojovník v něm přitom pořád je a čeká, až si ho člověk dovolí pustit ven."
+    "Bojovník může celý život ustupovat. Kolega si přivlastní Vaši práci a Vy mlčíte, doma chcete mít klid, a tak raději souhlasíte. Uvnitř přitom přesně víte, že máte sílu, které se sami trochu bojíte. Ta síla čeká, až ji použijete pro sebe."
   ],
   "18-6-15": [
     "Temný mág",
-    "Podle názvu by člověk čekal někoho, kdo druhé ovládá a manipuluje jimi. V životě to ale bývá i obráceně: člověk, který se sám nechává manipulovat, podléhá cizímu vlivu a ve vztazích neumí říct ne. I tady jde o moc nad vědomím, jen ji v rukou drží někdo jiný."
+    "Možná máte v životě člověka, po jehož slovech najednou nevíte, co si vlastně myslíte Vy. Vezme si Váš čas, energii i peníze a Vám je ještě trapné říct mu ne. V této karmě jde o moc nad vědomím a Vaším úkolem je vzít si tu svou zpátky."
   ],
   "21-7-13": [
     "Ničení a smrt mnoha duší",
-    "Název zní velmi těžce a člověk se ho může leknout. V životě se ale tato karma často projevuje úplně jinak, třeba velkou potřebou pomáhat a zachraňovat, prací v medicíně, v záchranářství nebo s lidmi v krizi, a někdy i tím, že člověk těžko snáší násilí a nespravedlnost ve světě. I tohle je projev stejné karmy, když ji člověk žije v plusu."
+    "Název zní velmi těžce, vím, a prosím, nelekejte se ho. V životě se projevuje hodně u lidí, kteří mají obrovskou potřebu pomáhat, pracují ve zdravotnictví, v záchranářství nebo s lidmi v krizi. Někdo to má tak, že nedokáže dokoukat zprávy, protože mu násilí a nespravedlnost ve světě způsobují skoro fyzickou bolest."
   ],
   "9-12-3": [
     "Osamělá žena / Připoutání k matce",
-    "Člověk by čekal někoho osamělého, kdo nemá partnera. Můžete ale žít dlouho ve vztahu nebo v manželství, a přesto se cítit sami, protože nejsilnější citové pouto máte pořád s maminkou a partner jako by stál až na druhém místě. Člověk se pak cítí osamělý přímo ve vztahu."
+    "Osamělost se u této karmy umí schovat i do manželství. Doma na Vás někdo čeká, a přitom s každou radostí i starostí voláte nejdřív mamince, protože ona Vám rozumí nejlépe. Člověk vedle Vás to cítí, časem se stáhne a Vy se potom i ve dvou cítíte sami."
   ],
   "21-10-7": [
     "Válečník víry",
-    "Člověk by čekal někoho, kdo ostatním vnucuje svou pravdu a se všemi se hádá. Může to ale být i člověk tichý a laskavý, který druhým neustále pomáhá, radí jim a zachraňuje je, i když ho o to nikdo nežádal. I tohle je vnucování své pravdy, i když na první pohled vypadá laskavě."
+    "Pravdu můžete druhým vnucovat i velmi laskavě. Například kamarád si přijde jen postěžovat a Vy mu hned řeknete, co má udělat, pošlete mu tři články a druhý den kontrolujete, jestli to udělal. Myslíte to samozřejmě dobře, jen on o radu vůbec nežádal."
   ],
   "6-14-8": [
     "Diktátor",
-    "Podle názvu by člověk čekal někoho, kdo všechny ovládá a rozkazuje. Často je to ale naopak člověk, který žije velmi nenápadně a skromně, svou sílu schovává a bojí se jakékoli moci, protože někde uvnitř cítí, jak velký vliv by mohl mít."
+    "Často tuto karmu mají lidé, kteří jsou velmi nenápadní. Odmítnou povýšení, v kolektivu sedí vzadu a o svých názorech mluví jen doma. Někde hluboko cítí, jak velký vliv by na lidi mohli mít, a raději ho vůbec nezkoušejí, aby nikomu neublížili."
   ],
   "9-15-6": [
     "Svět vášní a pohádek",
-    "Člověk by čekal někoho, kdo žije divoce, mění partnery a hledá jednu vášeň za druhou. Může to ale být i člověk velmi uzavřený a slušný, který navenek žije úplně obyčejný život a všechny svoje fantazie, nápady a touhy schovává jen pro sebe. Ten svět pohádek v něm přitom žije dál, jen o něm nikdo neví."
+    "Navenek můžete vést úplně obyčejný život, práce, nákup, večeře, seriál. V hlavě Vám přitom běží celý film, příběhy, touhy a nápady, o kterých jste nikdy nikomu neřekli, protože by si o Vás mysleli bůhvíco. Ten Váš svět je velmi živý a chce ven, třeba přes tvorbu."
   ],
   "12-16-4": [
     "Císař",
-    "Člověk by čekal někoho panovačného, kdo všechno řídí a ovládá. Může to ale být i úplně naopak: člověk, který nechce mít žádnou odpovědnost, nechává rozhodovat ostatní a sám se drží v pozadí. Téma moci je tam stejně silné, protože člověk tu moc celou odevzdává ostatním."
+    "Můžete to znát tak, že doma i v práci necháváte rozhodovat ostatní. „Udělejte to, jak chcete, mně je to jedno.“ A potom se zlobíte, že to dopadlo špatně. Císař v této chvíli odevzdal svou korunu někomu jinému a úkolem je vzít si ji zpátky i s odpovědností."
   ],
   "3-13-10": [
     "Odmítnutí sebe",
-    "Název zní velmi těžce a nemusí se Vás vůbec doslova týkat. Velmi často se tato karma projevuje tak, že člověk navenek žije úplně normálně, ale svoje přání a sny pořád odkládá, nežije svůj vlastní život a cítí se, jako by jen přežíval. I tohle je odmítání sebe, jen probíhá potichu."
+    "Tenhle název Vás nemusí vůbec vyděsit. Projevuje se to například tak, že na otázku, co byste chtěli Vy, nevíte, co odpovědět. Víte, co chce rodina, přátelé i šéf. Svoje sny jste tolikrát odložili, že už je sami neslyšíte, a dny utíkají jeden jako druhý."
   ],
   "21-10-16": [
     "Duchovní kněz / Průvodce",
-    "Člověk by čekal někoho hluboce věřícího, kdo ostatní duchovně vede. Může to ale být i člověk, který duchovní věci úplně odmítá, ničemu nevěří a všechno si potřebuje ověřit rozumem. I takový člověk se ale pořád točí kolem otázky víry."
+    "Možná se duchovním věcem spíš smějete a všechno si potřebujete ověřit rozumem. A stejně se Vám do života pořád vrací otázka, v co vlastně věříte a jestli má to všechno nějaký smysl. S touto karmou člověk víru hledá celý život, i když by to o sobě nikdy neřekl."
   ],
   "18-6-6": [
     "Milostná magie / Zbavení volby v lásce",
-    "Podle názvu by člověk čekal někoho, kdo se snaží partnera k sobě připoutat za každou cenu. Může to ale být i člověk, který se lásky bojí, drží si od vztahů odstup a nikoho k sobě blízko nepustí, jen aby nemusel prožívat strach, že o lásku přijde."
+    "V lásce to může vypadat tak, že si od člověka, který se Vám opravdu líbí, držíte odstup. Neodepíšete mu, najdete na něm chybu nebo si vyberete někoho, u koho Vám o nic nejde. Je to bezpečnější, protože o koho se nebojíte, toho nemůžete bolestivě ztratit."
   ],
   "9-3-21": [
     "Dozorce",
-    "Člověk by čekal někoho, kdo se povyšuje a kontroluje ostatní. Může to ale být i člověk, který se sám cítí neustále sledovaný, hodnocený a omezovaný a celý život má pocit, že ho někdo drží zkrátka. Kontrola a oddělenost tam tedy jsou, jen je člověk zažívá na sobě."
+    "S touto karmou máte často pocit, že Vás někdo pořád hlídá a hodnotí. V práci šéf, doma rodina, na ulici i cizí lidé. Pětkrát si přečtete zprávu, než ji odešlete, aby Vám nikdo nemohl nic vytknout. Dozorce v tu chvíli sedí hlavně ve Vaší hlavě a je na Vás velmi přísný."
   ],
   "15-8-11": [
     "Fyzická agrese",
-    "Člověk by čekal někoho agresivního, kdo se pere a řeší věci silou. Může to ale být i člověk velmi mírný, který svůj vztek celý život potlačuje, nikdy se neozve a všechno spolkne. Síla, která nemůže ven, se potom často projeví v těle nebo ve vztazích."
+    "Vztek můžete celý život polykat. Usmějete se, řeknete, že se nic neděje, a večer Vás bolí hlava, žaludek nebo máte úplně ztuhlá ramena. Síla, která nedostala jinou cestu ven, se ozve v těle, nebo jednou vybuchne doma kvůli neumytému nádobí."
   ],
   "18-3-12": [
     "Oběť a Zachránce",
-    "Člověk by čekal někoho, kdo se lituje a hraje si na oběť. Velmi často to ale vypadá obráceně: člověk, který neustále zachraňuje ostatní, stará se o všechny kolem a sám o pomoc nikdy nepožádá. I za touhle rolí zachránce se ale pořád schovává oběť."
+    "Poznáte se možná v tom, že Vám volají všichni, když mají problém, a Vy pokaždé všechno necháte a jedete. Když je potom zle Vám, nezavoláte nikomu, protože přece nebudete nikoho obtěžovat. Zachránce a oběť jsou v této karmě jeden a tentýž člověk."
   ]
 };
 const KARMA_ALIASES = { "9-9-18": "18-9-9", "9-18-9": "18-9-9" };
 
 const PROGRAM_EXAMPLES = {
-  "Adopce": "Čekali byste, že budete neustále přebírat cizí starosti a zachraňovat druhé. Může to být i naopak: člověk, který se bojí do čehokoli cizího zasáhnout, nikdy si neřekne o místo, které mu patří, a svou práci i zásluhy raději nechá jiným.",
-  "Inkvizice": "Čekali byste, že budete druhým něco zakazovat a kontrolovat je. Velmi často je to ale vnitřní hlas, který zakazuje hlavně Vám, takže si sami nedovolíte odpočinout, utratit peníze za sebe nebo udělat něco jen pro radost.",
-  "Pohádkový svět. Spisovatel, režisér": "Čekali byste snílka a umělce, který píše nebo tvoří. Můžete být ale i velmi praktický člověk s obyčejnou prací, který svou fantazii nikomu neukazuje a nechává ji žít jen ve své hlavě, třeba když si představuje, jak by mohl jeho život vypadat.",
-  "Odveta": "Podle názvu byste čekali člověka, který si pamatuje každou křivdu a čeká na odvetu. Může se to ale projevovat i tak, že všechno přejdete s úsměvem, a o to déle si to v sobě nesete a o to víc Vás to vyčerpává.",
-  "Špatná společnost/dobrá společnost": "Čekali byste, že se dostanete do špatné společnosti nebo pod vliv silného vůdce. Můžete být ale i velmi samostatní, do žádné skupiny nepatřit a stranit se lidí právě proto, že se bojíte, že byste se v nich ztratili.",
-  "Muzeum, nedostupnost / Přístup k cennostem": "Čekali byste, že si nebudete moct dovolit krásné věci a pohodlí. Může to být ale i tak, že doma krásné věci máte, a stejně je nepoužíváte, šetříte je na zvláštní příležitost a nedovolíte si je užít.",
-  "Zbavit se starého": "Čekali byste člověka, který doma hromadí staré věci a nic nevyhodí. Velmi často je to ale v hlavě a ve vztazích: byt můžete mít úplně čistý a prázdný, a přitom se pořád držíte starých křivd, lidí nebo představ, které už dávno nefungují.",
-  "Krása (fyzická nebo duchovní)": "Na první pohled by se zdálo, že se budete hodně zabývat vzhledem a tím, jak působíte. Může to ale být i úplně naopak: člověk, který o sebe skoro nepečuje, schovává se v pohodlném oblečení a nechce, aby se na něj někdo díval.",
-  "Rukojmí": "Čekali byste, že se ocitnete v nějaké opravdu těžké situaci. Velmi často se ale program projeví mnohem tišeji, tím, že si přestanete vážit toho, co máte, zdraví, blízkých nebo klidu, a uvidíte to až ve chvíli, kdy hrozí, že o to přijdete.",
-  "Manipulace s dětmi": "Čekali byste, že budete ovlivňovat děti nebo partnera. Může to ale být i opačně, že jste sami jako dítě žili podle cizí vůle nebo tak žijete teď ve vztahu, a to, co vytváříte, Vám nikdy úplně nepatří.",
-  "Mimikry": "Čekali byste, že budete kopírovat úspěšné lidi. Může se to ale projevovat tak, že se v každé společnosti chováte jinak, přizpůsobíte se každému, a když jste sami, nevíte, kým vlastně jste.",
-  "Beznaděj": "Čekali byste člověka smutného, který nevidí smysl. Můžete ale působit jako velký optimista, který všechny kolem povzbuzuje, a přitom sami sobě uvnitř moc nevěříte a o svých vlastních snech pochybujete.",
-  "Soukromí": "Čekali byste, že budete nosit cizí tajemství. Může to ale být i tak, že sami nikomu nic neřeknete, své soukromí si hlídáte až přehnaně a nikoho k sobě opravdu blízko nepustíte.",
-  "Imaginární svoboda": "Čekali byste člověka, který žije svobodně a podle sebe. Můžete ale žít úplně usazeně, mít stabilní práci i rodinu, a uvnitř mít pocit, že jste svobodu nikdy nezažili a jen o ní sníte.",
-  "Veřejná hanba": "Čekali byste, že se Vám stane něco trapného na veřejnosti. Mnohem častěji se to ale projeví strachem: raději nic neřeknete, nevystoupíte a nezkusíte nic nového, jen abyste nevypadali směšně.",
-  "Vtip/vážnost": "Čekali byste člověka, který všechno zlehčuje vtipem. Můžete být ale i velmi vážní, všechno berete do hloubky a humor si nedovolíte, protože máte pocit, že by Vás pak lidé nebrali vážně.",
-  "Ticho": "Člověk by si představil někoho tichého, kdo málo mluví. Můžete ale mluvit hodně a rádi, a přesto o tom nejdůležitějším, o svých pocitech a o tom, co opravdu chcete, nikdy nic neřeknete.",
-  "Čistý tok": "Čekali byste člověka duchovního, který pomáhá lidem. Program se ale může projevit i tak, že duchovní věci úplně odmítáte, a o to víc pak cítíte únavu a prázdnotu, protože Vaše energie nemá kam proudit.",
-  "Vzrušení, rizika, adrenalin": "Podle názvu by to byl člověk, který vyhledává adrenalin a riziko. Můžete ale být i velmi opatrní, nic neriskovat a adrenalin si nevědomě dodávat jinak, třeba hádkami, dramaty ve vztazích nebo tím, že všechno děláte na poslední chvíli.",
-  "Mučení, šikana": "Čekali byste, že budete v pozici někoho, kdo ubližuje, nebo komu ubližují. Velmi často se to ale děje uvnitř: k sobě jste přísnější, než by k Vám kdy byl kdokoli jiný, a za každou chybu se trestáte.",
-  "Past": "Na první pohled by se zdálo, že se ocitnete v situaci, ze které není cesty ven. Můžete ale mít naopak tolik možností a nápadů, že se nedokážete pro žádnou rozhodnout, a právě to se stane Vaší pastí.",
-  "Podvádění ze strany žen, problémy s mateřstvím": "Čekali byste zklamání od žen kolem sebe. Může se to ale projevit i tak, že péči a podporu nedokážete přijmout, nic si nevezmete a pomoc od druhých odmítnete dřív, než ji vůbec nabídnou.",
-  "Vyhoření / Vzplanutí": "Čekali byste člověka, který jede naplno, až vyhoří. Může to ale být i člověk, který se do ničeho naplno nepustí, protože se bojí, že by se zase vyčerpal, a energie v něm pak zůstává nevyužitá.",
-  "Zrada a zhýralost": "Čekali byste divoký život a zrady. Můžete ale žít velmi skromně a slušně, a přitom zrazovat hlavně sami sebe tím, že děláte malé věci, přestože máte sílu na velké.",
-  "Strach ze zklamání, opakování podvodu": "Čekali byste, že Vás lidé budou opakovaně podvádět. Může to ale být i člověk, který se zklamání bojí natolik, že nikomu nedůvěřuje, všechno kontroluje a raději nic nečeká, aby nebyl zklamaný.",
-  "Milionářský kód": "Podle názvu to vypadá, že budete bohatí. Může se ale stát, že peníze máte, a přesto se pořád cítíte v nedostatku, nebo naopak vyděláváte málo, protože se velkých peněz potají bojíte.",
-  "Změna uspořádání / Cizí místo": "Čekali byste, že se budete často stěhovat a měnit prostředí. Můžete ale žít celý život na jednom místě a pořád mít pocit, že tam nepatříte a že Vaše místo je někde jinde.",
-  "Mlha": "Čekali byste člověka zmateného, který neví, co chce. Můžete ale působit naprosto jasně a rozhodně, a přitom se rozhodovat podle domněnek a podle toho, co si myslíte, že si myslí ostatní.",
-  "Ztráta autority": "Čekali byste, že nebudete respektovat starší a učitele. Může to být i naopak, že autority až přehnaně uznáváte, sami sebe za autoritu nikdy nepovažujete a svoje zkušenosti podceňujete.",
-  "Strach z naplnění kariéry": "Čekali byste, že se budete bát kariéry. Můžete ale pracovat strašně moc a být v práci úspěšní, a přitom se pořád vyhýbat tomu jednomu kroku, který by Vás posunul na úplně novou úroveň.",
-  "Speciální mise, exkluzivní": "Čekali byste člověka výjimečného a výrazného. Můžete se ale snažit být úplně obyčejní a nenápadní, svou jinakost schovávat, a právě proto se v obyčejném životě cítíte tak nesví.",
-  "Trenér, krotící agresi": "Čekali byste klidného člověka, který zklidní každý konflikt. Může to ale být i člověk, který kolem sebe pořád přitahuje agresivní lidi a situace a ještě neví, že právě on je ten, kdo je umí zkrotit.",
-  "Akademické znalosti": "Člověk by si řekl, že půjde o někoho, kdo studuje a má tituly. Můžete ale školu nesnášet nebo ji nedokončit, a přitom se celý život učíte sami, čtete a potřebujete všemu do hloubky rozumět.",
-  "Vězeňský program": "Čekali byste, že budete v nějakém omezení nebo nesvobodě. Můžete ale působit úplně svobodně a přitom sami sebe svazovat pravidly, povinnostmi a tím, co se má, takže se necítíte volně ani ve vlastním domě.",
-  "Konečnost bytí": "Čekali byste, že kolem Vás bude hodně konců a rozpadů. Může se to ale projevovat i tak, že nic nedokážete ukončit a táhnete vztahy, práce i projekty, které už dávno skončily.",
-  "Pošlapat víru / Obnovit víru": "Čekali byste člověka, který hledá něco výjimečného a silně věří. Můžete ale působit jako člověk, který nevěří vůbec ničemu, a přitom v sobě nosíte velké zklamání z toho, čemu jste kdysi věřili.",
-  "Škody na majetku": "Čekali byste, že budete přicházet o věci a majetek. Může to ale být i člověk, který se o své věci tak bojí, že je přehnaně hlídá, a strach o majetek mu bere víc radosti než samotná ztráta.",
-  "Zmizení rodu. Degenerace / Síla rodu": "Podle názvu by se zdálo, že se rod bude zmenšovat nebo zanikat. Můžete ale mít velkou rodinu a hodně příbuzných, a přitom se v ní cítit úplně sami, bez opravdového spojení s předky.",
-  "Sebedestrukce": "Čekali byste člověka, který si sám ničí život. Velmi často se to ale projevuje nenápadně, třeba přetěžováním, nedostatkem spánku nebo tím, že si nikdy nedovolíte odpočinout, dokud tělo samo neřekne dost.",
-  "Harmonie, znamení": "Čekali byste, že budete výrazně jiní než ostatní. Můžete ale svou jinakost celý život potlačovat, snažit se zapadnout a být jako všichni, a právě to Vám bere přirozenou harmonii.",
-  "Vina pro všechny": "Čekali byste, že se budete pořád cítit vinni. Může se to ale projevovat i jako zachraňování: pořád pomáháte, nesete za ostatní víc odpovědnosti, než musíte, a vinu cítíte až ve chvíli, kdy si dovolíte myslet na sebe.",
-  "Znehodnocení": "Čekali byste, že budete znehodnocovat druhé. Velmi často ale znehodnocujete hlavně sami sebe, své výsledky, své tělo i to, co máte, a pochvalu od druhých nedokážete přijmout.",
-  "Neplodnost": "Podle názvu byste čekali téma dětí. Program se ale velmi často týká výsledků: hodně pracujete, hodně dáváte, a přesto Vám práce nepřináší plody, které by odpovídaly tomu, kolik jste do ní vložili.",
-  "Systémová chyba, viry": "Čekali byste člověka, který všude vidí chyby. Může to ale být i člověk, který chyby vidí, jenže na ně nikdy nahlas neupozorní, aby nikoho neurazil, a sám pak trpí v systému, který nefunguje.",
-  "Tajná láska": "Čekali byste, že budete mít tajný vztah. Mnohem častěji je to ale tajná láska ke svým vlastním touhám a snům, které si nikdy nedovolíte nahlas přiznat ani sami sobě.",
-  "Strach z důvěry v Boha": "Čekali byste člověka, který nevěří ve vyšší sílu. Můžete ale být i velmi věřící, a přitom všechno kontrolovat a plánovat, protože v hloubi duše nevěříte, že se o Vás život postará.",
-  "Lakomost": "Čekali byste člověka, který šetří a nerad dává. Může to být ale i člověk velmi štědrý k ostatním, který je lakomý hlavně k sobě, na sebe nikdy nic neutratí a vlastní potřeby odkládá.",
-  "Vychloubání": "Čekali byste člověka, který se rád chlubí. Můžete ale naopak svoje úspěchy schovávat a zlehčovat, a přitom uvnitř velmi toužíte, aby je někdo viděl a ocenil.",
-  "Posvátná oběť": "Čekali byste, že budete obětovat pohodlí kvůli vyšším hodnotám. Může to být ale i obráceně, že obětujete zdraví a vztahy kvůli práci a jistotám, a právě přes tento program se učíte, co je opravdu důležité.",
-  "Komplex závislých vztahů / Komfort": "Čekali byste, že budete závislí na partnerovi. Můžete ale působit velmi nezávisle, nikoho nepotřebovat, a přitom se bát být sami se sebou, a proto pořád něco dělat, abyste nemuseli cítit prázdno.",
-  "Strach z přijetí magické moci": "Čekali byste člověka, který se zajímá o energie a léčení. Můžete ale tyto věci úplně odmítat a smát se jim, a přitom mít silnou intuici, kterou si nedovolíte brát vážně.",
-  "Přecenění síly, nespolehlivost upevnění/pojištění": "Čekali byste, že se budete spoléhat na to, co už máte. Může se to ale projevit i opačně, neustálou nejistotou, že nic nevydrží, a potřebou se pořád pojišťovat a hlídat.",
-  "Mnohorozměrný úspěch/Dar jako těžké břemeno („dar krále Midase“, „Zlatý dar“)": "Čekali byste velký úspěch v mnoha oblastech. Můžete ale mít tolik talentů a cest, že žádnou nedotáhnete do konce, a úspěch, který by mohl být velký, se rozdrobí.",
-  "Vysoká duchovní mise sjednocení": "Čekali byste člověka, který kolem sebe sjednocuje lidi. Můžete ale být i samotář, který se skupinám vyhýbá, a přitom se lidé přirozeně sbližují, když jste mezi nimi.",
-  "Vyhoštění ze systému": "Čekali byste, že Vás odněkud vyhodí nebo vyloučí. Může to ale být i člověk, který se systému úplně přizpůsobí, potlačí svou vůdčí sílu a pak se v něm dusí.",
-  "Nebezpečí na cestě, pohyb vpřed, rozhodování": "Čekali byste člověka, který se hodně pohybuje a riskuje. Můžete ale dlouho stát na místě a bát se jakéhokoli rozhodnutí, a právě to stání je pro Vás největší nebezpečí.",
-  "Ochrana důležitých zájmů": "Čekali byste člověka, který si pevně hájí to, na čem mu záleží. Velmi často ale hájíte všechny kolem a svoje vlastní zájmy odsouváte, jako by nebyly důležité.",
-  "Spiknutí, spiklenci": "Čekali byste, že budete něco tajně organizovat. Může to ale být i tak, že máte pocit, že se ostatní spikli proti Vám, a nevidíte, jak velký vliv sami máte na lidi kolem sebe.",
-  "Skryté tajemství": "Čekali byste člověka, který něco skrývá před ostatními. Mnohem častěji ale něco tajíte sami před sebou, své stránky, které jste ještě neobjevili, protože se do sebe bojíte podívat.",
-  "Imobilizace": "Čekali byste člověka, který zamrzne na jednom místě. Můžete ale působit velmi aktivně, pořád něco dělat, a přitom se roky točit v kruhu ve stejných názorech a reakcích.",
-  "Chrám/znesvěcení": "Čekali byste, že si vytvoříte svůj uzavřený svět. Může to být ale i naopak, že žádný vlastní prostor nemáte, všichni k Vám chodí, jak chtějí, a Vy si nedokážete ohlídat své hranice.",
-  "Paralelní láska": "Podle názvu byste čekali dva vztahy najednou. Velmi často se to ale týká zájmů a tvorby: máte rozdělanou spoustu věcí najednou a srdce se Vám trhá mezi několika směry.",
-  "Apogeum (krach). Nejlepší/nejhorší": "Čekali byste člověka, který chce být ve všem nejlepší. Může to ale být i člověk, který se raději vůbec nepokusí, protože kdyby to nebylo na sto procent, bylo by to pro něj horší než nic.",
-  "Nikdo": "Čekali byste, že budete bojovat proti systému a pravidlům. Můžete se ale systému tiše podřídit, splynout s davem a mít pocit, že jste nikdo, protože jste svou vlastní cestu nikdy nezkusili.",
-  "Život v dostatku": "Čekali byste, že budete žít v dostatku. Může se ale stát, že naplno fungujete jen v krizi: když je zle, jste nejlepší, a když je klid, nevíte si se sebou rady a dostatek si nedovolíte užít.",
-  "Neklidné duše": "Čekali byste, že se kolem Vás bude pořád něco dít. Můžete ale žít navenek velmi klidně a neklid nosit uvnitř, v hlavě, ve spánku nebo v pocitu, že Vám pořád něco chybí.",
-  "Magické poznání. Idealizace rodiny": "Čekali byste, že rodinu budete idealizovat. Může to být i naopak, že jste z rodiny velmi zklamaní a přísně ji soudíte, a to jen proto, že jste od ní čekali příliš mnoho.",
-  "Zapouzdření, pohřbení/rozbití, nebezpečné skladování": "Čekali byste, že budete věci dlouho nosit v sobě. Můžete ale naopak všechno hned vyslovit a hned řešit, a to nejdůležitější, co v sobě zraje, nenecháte dozrát a uspěcháte to.",
-  "Skrývání pravdy": "Možná si řeknete, že přece nikdy nelžete. Přitom se program může projevovat tak, že o sobě mlčíte, nikomu neukážete, jak Vám opravdu je, a na otázku, jak se máte, vždycky odpovíte, že dobře. I tohle patří ke skrývání pravdy, i když přitom nikomu nelžete.",
-  "Rozvod": "Podle názvu byste čekali rozvod. Program se ale často projeví tak, že zůstanete ve vztahu, kde se každý vyvíjí jinou rychlostí, a svůj vlastní růst zpomalíte, jen aby partner nezůstal pozadu.",
-  "Falešný": "Čekali byste, že budete něco předstírat. Velmi často je to ale život, který navenek vypadá dobře a správně, a přitom necítíte, že je opravdu Váš.",
-  "Přinášení dobra a přinášení štěstí": "Čekali byste, že budete druhým nosit štěstí. Může se ale stát, že dobro dáváte všem kromě sebe, a pak se cítíte prázdní a nedocenění.",
-  "Porušení hierarchie": "Čekali byste, že budete porušovat pravidla a hierarchii. Můžete je ale dodržovat až přehnaně, a o to víc Vás pak rozčiluje, když je nedodržují ostatní.",
-  "Zaměření/Rozptýlení": "Čekali byste člověka s velkými cíli. Můžete ale mít tolik plánů, že se rozptýlíte do všech stran, a z velkého cíle zbude jen spousta rozdělaných věcí.",
-  "Vězeň / Návrat svobody": "Čekali byste, že budete něčím spoutaní. Můžete ale utíkat před každým závazkem a mít pocit svobody, a přitom Vás svazuje právě strach z toho, že byste se na něco opravdu zavázali.",
-  "Krása, útulnost v domově": "Čekali byste krásný a útulný domov. Můžete ale mít doma chaos a nepořádek, a přesto cítit, jak moc Vás prostředí ovlivňuje a jak špatně se Vám v něm odpočívá.",
-  "Diktátor / Otevření síly ve prospěch lidí": "Čekali byste někoho, kdo ostatní ovládá. Často je to ale člověk, který svou sílu schovává, protože se bojí, že by s ní někomu ublížil.",
-  "Duše přinesená v oběť / Neopodstatněná oběť": "Čekali byste, že se budete obětovat pro druhé. Můžete ale působit jako člověk, kterému všechno jde lehce, a přitom uvnitř cítíte bolest, o které nikdo neví.",
-  "Osamělá žena / Připoutání k matce": "Čekali byste osamělost. Můžete ale žít ve vztahu, a přitom nejsilnější citové pouto mít pořád s maminkou, takže partner stojí jakoby na druhém místě.",
-  "Válečník / Odmítání touhy dobývat": "Čekali byste bojovníka, který jde tvrdě za cílem. Můžete se ale konfliktům vyhýbat a svou sílu schovávat, protože se jí sami bojíte.",
-  "Fyzická agrese / Dokazování, navracení své pravdy": "Čekali byste agresi a boj. Můžete být ale velmi mírní, vztek v sobě potlačovat, a síla, která nemůže ven, se pak projeví v těle.",
-  "Fyzické utrpení / Oběť a Zachránce": "Čekali byste roli oběti. Můžete ale být ten, kdo pořád zachraňuje ostatní a sám o pomoc nikdy nepožádá.",
-  "Energetické působení na city / Milostná magie": "Čekali byste, že se budete snažit partnera k sobě připoutat. Můžete se ale lásky bát a držet si od vztahů odstup, jen abyste nemuseli cítit strach ze ztráty.",
-  "Temný mág / Vládce vědomí": "Čekali byste, že budete ovlivňovat druhé. Může to ale být i opačně, že sami snadno podléháte cizímu vlivu a neumíte říct ne.",
-  "Potlačená duše / Zapomenuté pravdy": "Čekali byste člověka, který se nechá ovládat. Můžete ale reagovat výbušně na každé omezení, a právě v tom se často ozývá stará bolest z potlačení.",
-  "Rozklad a smrt mnoha Duší / Znovuzrození Duší": "Název zní těžce, v životě se ale často projevuje velkou potřebou pomáhat lidem v krizi nebo tím, že těžko snášíte nespravedlnost a násilí ve světě.",
-  "Svobodné vztahy": "Čekali byste, že budete ve vztazích potřebovat hodně volnosti. Můžete ale žít ve velmi tradičním vztahu a uvnitř cítit, že se v něm dusíte, a nevědět proč.",
-  "Lehkomyslný mluvka": "Čekali byste člověka, který řekne víc, než má. Můžete ale mlčet až přehnaně, hlídat každé slovo a bát se, že řeknete něco špatně.",
-  "Překonávání obtíží": "Čekali byste, že Váš život bude těžký. Můžete ale mít život docela klidný a obtíže si nevědomě vytvářet sami, protože jen v boji cítíte, že opravdu žijete.",
-  "Osamělý mudrc": "Čekali byste samotáře. Můžete být ale pořád mezi lidmi, a přesto se cítit sami, protože s nikým nemůžete mluvit o tom, co Vás opravdu zajímá.",
-  "Asketa": "Čekali byste člověka, který si všechno odpírá. Může to ale být i opačně, že se do požitků vrháte až přehnaně, a přitom Vás nic opravdu nenasytí.",
-  "Poutník": "Čekali byste člověka, který hodně cestuje. Můžete ale celý život žít na jednom místě a cítit neklid, protože Vaše duše potřebuje pohyb a nové obzory.",
-  "Lídr": "Čekali byste člověka, který vede ostatní. Můžete se ale vedení bát, nechat rozhodovat druhé a pak se zlobit, že to dělají špatně.",
-  "Inženýr": "Čekali byste člověka technického a přesného. Můžete ale působit chaoticky, a přitom v hloubi duše potřebovat všemu rozumět a mít věci pod kontrolou.",
-  "Učený": "Čekali byste člověka, který hledá pravdu a hodně čte. Můžete ale dlouho žít podle cizích názorů a hotových odpovědí a teprve časem cítit, že Vám to nestačí.",
-  "Ženské kouzlo": "Čekali byste přitažlivost a charisma. Může to být ale i naopak, že si svou přitažlivost nepřiznáte, schováváte se a myslíte si, že na Vás není nic zajímavého.",
-  "Oběť lásky": "Čekali byste, že se pro lásku budete obětovat. Můžete ale lásku úplně odmítat a tvrdit, že ji nepotřebujete, protože jste se v ní kdysi příliš ztratili.",
-  "Ambice, touha zvítězit": "Čekali byste člověka, který chce vždycky vyhrát. Můžete se ale soutěžení úplně vyhýbat, protože prohra by pro Vás byla tak bolestivá, že raději vůbec nezačnete.",
-  "Duchovní stagnace": "Čekali byste, že se zastavíte v duchovním růstu. Můžete ale naopak pořád hledat nové metody, kurzy a učitele, a přitom přešlapovat na místě.",
-  "Interakce": "Čekali byste člověka, který je pořád mezi lidmi. Můžete se ale lidem vyhýbat, a přitom Vás kontakt s nimi nabíjí víc, než si myslíte.",
-  "Vůdčí potenciál": "Čekali byste přirozeného vůdce. Můžete ale stát v pozadí, poslouchat ostatní a pak se cítit nespokojení, protože víte, že byste to udělali lépe.",
-  "Ideální láska": "Čekali byste, že budete hledat dokonalý vztah. Může se to ale projevit i tak, že ve vztahu jste, a přesto ho pořád porovnáváte s ideálem ve své hlavě, který žádný skutečný člověk nesplní.",
-  "Pevnost vědění": "Čekali byste člověka s pevnými principy. Můžete ale své názory pořád měnit podle ostatních a cítit, že Vám chybí vnitřní opora.",
-  "Kyvadlo rovnováhy": "Čekali byste velké výkyvy nálad. Můžete ale působit naprosto vyrovnaně a kolísání nosit uvnitř, mezi tím, co chcete, a tím, co si myslíte, že byste měli.",
-  "Mírotvůrce": "Čekali byste člověka, který urovnává konflikty. Může to být ale i člověk, který kvůli klidu ustoupí vždycky, i když je to proti jeho vlastnímu pocitu spravedlnosti.",
-  "Transformace": "Čekali byste život plný velkých proměn. Můžete ale změnám vzdorovat a držet se starého, a proměny pak přicházejí prudčeji, než by musely.",
-  "Vědomá samota": "Čekali byste, že budete rádi sami. Můžete se ale samoty bát, mít kolem sebe pořád lidi, a přitom se neumět opřít sami o sebe.",
-  "Uspořádanost": "Čekali byste člověka, který má všechno uspořádané. Můžete mít ale v životě chaos, a o to víc toužit po řádu, který si zatím neumíte vytvořit.",
-  "Pevnost ducha": "Čekali byste člověka, který všechno vydrží. Můžete ale působit křehce, a přitom mít v sobě sílu, kterou jste ještě nevyzkoušeli.",
-  "Idealista": "Čekali byste snílka, který věří v lepší svět. Můžete ale působit velmi cynicky a nevěřit ničemu, a přitom být uvnitř jen hluboce zklamaní ve svých ideálech.",
-  "Hledání svobody": "Čekali byste člověka, který bojuje za svobodu. Můžete se ale přizpůsobovat a snášet tlak, a svobodu hledat jen ve snech nebo v únicích.",
-  "Ambice a energie": "Čekali byste člověka plného ohně a ambicí. Můžete ale působit unaveně a bez chuti, protože svůj oheň už dlouho nemáte kde uplatnit.",
-  "Vykonavatel osudů": "Čekali byste, že budete měnit osudy druhých. Můžete se ale vlivu bát a zůstávat neutrální, a přitom lidé kolem Vás reagují na Vaši přítomnost víc, než tušíte.",
-  "Nepřijetí vlastního těla (krásy)": "Čekali byste, že se nebudete mít rádi. Můžete ale o své tělo až přehnaně pečovat, cvičit a hlídat se, a přesto se v něm necítit dobře.",
-  "Patriarcha": "Čekali byste člověka, který drží řád a vede rodinu. Můžete ale odpovědnost odmítat a nechávat ji druhým, a cítit, že Vám chybí pevná půda pod nohama.",
-  "Mrcha": "Podle názvu byste čekali výraznou a provokativní osobnost. Můžete být ale tichí a nenápadní, svou energii schovávat, a o to silněji v sobě cítit napětí, které nemůže ven.",
-  "Diplomat": "Čekali byste člověka, který umí najít správná slova. Může to být ale i člověk, který kvůli klidu mlčí a svůj názor nikdy neřekne.",
-  "Oběť pro sen": "Čekali byste, že kvůli snu obětujete pohodlí. Můžete ale sen úplně odložit, žít pohodlně, a přitom cítit, že Vám něco důležitého chybí.",
-  "Vědomá oběť": "Čekali byste člověka, který jde vědomě přes těžkosti. Můžete se ale těžkostem vyhýbat, a život Vás k nim pořád vrací, dokud jimi neprojdete.",
-  "Trenér": "Čekali byste člověka, který posouvá ostatní. Můžete ale tlačit hlavně sami sebe, být k sobě přísní a k ostatním jen jemní.",
-  "Pán svého osudu": "Čekali byste člověka, který má život pevně v rukou. Můžete ale žít podle ostatních, čekat, až za Vás rozhodnou, a mít pocit, že Váš život řídí někdo jiný.",
-  "Osvícený": "Čekali byste člověka hlubokého, který jde pod povrch věcí. Můžete ale žít velmi rychle a povrchně a hloubku k sobě nepouštět, protože by Vás mohla zabolet.",
-  "Bezhlavý romantik": "Čekali byste velkou emocionalitu a romantiku. Můžete ale působit velmi rozumně a chladně a city schovávat, aby Vás nemohly zranit.",
-  "Osvobození": "Čekali byste člověka, který touží po svobodě. Můžete ale žít v závislosti na lidech, zvycích nebo strachu a ani si nevšimnout, jak moc Vás svazují.",
-  "Nedostatek víry v sebe sama": "Čekali byste nejistého člověka. Můžete ale působit velmi sebevědomě, a přitom uvnitř pořád pochybovat a potřebovat potvrzení od druhých.",
-  "Zvrat osudu": "Čekali byste náhlé zvraty. Můžete ale žít velmi předvídatelně a vyhýbat se změnám, a pak přijde zvrat, který jste si nevybrali.",
-  "Cesta pokušení": "Čekali byste, že budete podléhat pokušení. Můžete se ale hlídat tak přísně, že si nedovolíte ani obyčejnou radost, a tak s pokušením vlastně bojujete pořád.",
-  "Promarněná šance": "Čekali byste, že Vám šance budou utíkat. Může to ale být i tak, že šance pořád přicházejí, a Vy čekáte na lepší chvíli, až budete připravení.",
-  "Metamorfózy osudu": "Čekali byste život plný proměn. Můžete se ale snažit, aby se nic neměnilo, a o to bolestivěji pak prožíváte změny, které přijdou samy.",
-  "Oheň lásky": "Čekali byste velkou vášeň a lásku. Můžete ale své city tlumit, žít vztah klidně a rozumně a cítit, že v něm chybí oheň.",
-  "Tvůrce nové reality": "Čekali byste člověka, který bourá staré a tvoří nové. Můžete ale žít úplně podle starých pravidel a uvnitř cítit, že Vás to dusí.",
-  "Láska bez hranic": "Čekali byste otevřené srdce pro všechny. Může to být ale i člověk, který se kvůli zraněním uzavřel a nikoho k sobě nepustí.",
-  "Úspěšný vládce": "Čekali byste člověka, který umí vést a vládnout. Můžete ale odpovědnost odmítat, nechat věci plynout v chaosu a pak se cítit bezmocní."
+  "Adopce": "Projevit se může i tím, že si nikdy neřeknete o místo, které Vám patří. Kolega si například vezme zásluhu za Vaši práci a Vy jen pokrčíte rameny. Starost o všechno cizí Vám jde výborně a na svoje vlastní nezbývá čas.",
+  "Inkvizice": "Inkvizitor u Vás může sedět přímo v hlavě. Chcete si koupit něco hezkého a hned slyšíte, že je to zbytečné. Lehnete si odpoledne na gauč a máte výčitky. Takhle si umí člověk zakázat skoro každou radost.",
+  "Pohádkový svět. Spisovatel, režisér": "Můžete mít úplně obyčejnou práci s tabulkami a nikdy v životě nenapsat ani řádek. A pak jedete tramvají, díváte se na lidi a v hlavě jim vymýšlíte celé příběhy. Ta fantazie je Váš dar a zatím o ní víte jen Vy.",
+  "Odveta": "Někdo Vám ublíží, Vy se usmějete a řeknete, že je to v pořádku. Za tři roky si pořád pamatujete každé slovo, i to, co měl ten člověk na sobě. Odveta potom probíhá uvnitř a nejvíc síly bere Vám.",
+  "Špatná společnost/dobrá společnost": "Je možné, že do žádné party nepatříte a skupinám se vyhýbáte. Většinou za tím bývá zkušenost, že jste se kdysi mezi lidmi ztratili a dělali věci jen proto, abyste zapadli. Úkol je pro Vás najít svoje lidi, mezi kterými můžete zůstat sami sebou.",
+  "Muzeum, nedostupnost / Přístup k cennostem": "Znáte krásný servis po babičce, který stojí ve vitríně a pije se z hrnku s ulomeným uchem? Přesně takhle to vypadá. Hezké věci doma máte, jen čekají na nějakou zvláštní příležitost a ta pořád nepřichází.",
+  "Zbavit se starého": "Doma můžete mít krásně vyklizeno a každou sezonu třídit skříň. Potom ale otevřete telefon a pořád tam máte zprávy od člověka, který z Vašeho života dávno odešel. To staré se velmi často drží v hlavě a ve vztazích.",
+  "Krása (fyzická nebo duchovní)": "Někdy se téma krásy pozná podle toho, že se člověk nerad fotí, chodí ve volném oblečení, aby si ho nikdo nevšiml, a kompliment hned shodí. „Prosím Tě, to je staré tričko.“ I takový vztah ke své kráse je součást tohoto programu.",
+  "Rukojmí": "V běžném životě to bývá mnohem tišší, než jak název zní. Zdraví, blízcí i klid jsou pro Vás samozřejmost, pořád řešíte něco důležitějšího. Teprve když se objeví riziko, že o to přijdete, uvidíte, jak velkou to pro Vás má cenu.",
+  "Manipulace s dětmi": "Možná jste to byli právě Vy, kdo jako dítě plnil cizí představy. Chodili jste na klavír, protože to chtěla maminka, a školu vybral tatínek. Dospělý člověk potom něco vytvoří a pořád má pocit, že to vlastně není jeho.",
+  "Mimikry": "S každým člověkem dokážete být trochu někdo jiný. S jedním se smějete, s druhým řešíte vážné věci a každý odchází s pocitem, že si s Vámi skvěle rozumí. Večer zůstanete sami a vůbec netušíte, co se líbí Vám.",
+  "Beznaděj": "Pro ostatní můžete být ten nejlepší optimista, zavoláte, povzbudíte, řeknete, že to určitě zvládnou. Jakmile dojde na Vaše vlastní sny, řeknete si, že pro Vás už je asi pozdě. Tohle místo stojí za pozornost, protože ta víra ve Vás je, jen ji zatím rozdáváte druhým.",
+  "Soukromí": "Lidé Vás mohou znát roky a jednou zjistí, že o Vás vlastně nic nevědí. Na otázku odpovíte otázkou a řeč otočíte zpátky k nim. Cizí tajemství jsou u Vás v bezpečí a do svého vlastního světa pustíte málokoho.",
+  "Imaginární svoboda": "Stabilní práce, rodina, hypotéka, všechno v pořádku. A pak se díváte na cizí fotky z cest a sevře se Vám srdce. Svoboda pro Vás zůstává někde ve snech a možná jste si nikdy neřekli, co přesně by pro Vás znamenala.",
+  "Veřejná hanba": "Na poradě máte dobrý nápad, celou dobu ho nosíte v hlavě a nakonec nic neřeknete. Za pět minut ho vysloví někdo jiný a všichni ho chválí. Strach, že budete vypadat směšně, Vás takhle může připravit o spoustu krásných věcí.",
+  "Vtip/vážnost": "Můžete být člověk, který bere všechno velmi vážně a vtip o sobě si nese v hlavě ještě týden. Humor si nedovolíte, protože by si o Vás ostatní mohli myslet, že jste povrchní. Trocha lehkosti Vám v tomto programu udělá velmi dobře.",
+  "Ticho": "Mluvit přitom můžete celé hodiny, o práci, o dětech i o tom, co bylo včera v televizi. Jen když přijde řeč na to, co Vás bolí a co opravdu chcete, řeknete „to je jedno“ a jdete umýt nádobí. V tomhle místě ticho začíná.",
+  "Čistý tok": "Pokud Vám duchovní věci nic neříkají, projeví se to spíš na energii. Spíte, odpočíváte, a stejně jste unavení a prázdní. Ten tok ve Vás potřebuje někam proudit, třeba přes pomoc lidem, tvorbu nebo i obyčejnou procházku o samotě.",
+  "Vzrušení, rizika, adrenalin": "Skákat padákem kvůli tomu nemusíte. Adrenalin si člověk umí vyrobit i doma, například vyvolá hádku, když je dlouho klid, nebo nechá všechno na poslední noc před termínem. Tělo ho dostane tak jako tak, záleží jen na tom, odkud.",
+  "Mučení, šikana": "Zkuste si někdy všimnout, jak sami se sebou mluvíte, když něco pokazíte. Dobrému příteli byste takové věci nikdy neřekli. Tenhle program se velmi často odehrává uvnitř a člověk je potom sám sobě tím nejpřísnějším trestem.",
+  "Past": "Člověk se může chytit i do vlastních možností. Máte pět nápadů, tři cesty a každý týden nadšení pro něco nového, jenže vybrat jednu znamená vzdát se ostatních. A tak zůstanete stát na místě a rok je pryč.",
+  "Podvádění ze strany žen, problémy s mateřstvím": "Sledujte, co se s Vámi děje, když Vám chce někdo pomoct. „Děkuji, já to zvládnu.“ Pomoc odmítnete dřív, než ji ten člověk stihne nabídnout, protože někde v dětství jste zjistili, že na ženskou péči se nemůžete spolehnout.",
+  "Vyhoření / Vzplanutí": "Někdo hoří, až shoří, a někdo si z minulého vyhoření odnesl, že se už do ničeho naplno nepustí. Začnete opatrně, držíte si odstup a ohlídáte si, aby Vás nic moc nepohltilo. Energie potom zůstane ve Vás a cítíte ji jako neklid.",
+  "Zrada a zhýralost": "Zradit se dá i vlastní potenciál. Žijete slušně, nikomu neubližujete, chodíte do práce, která Vás dávno nebaví, a říkáte si, že takhle to má přece každý. Uvnitř přitom dobře víte, že máte sílu na mnohem větší věci.",
+  "Strach ze zklamání, opakování podvodu": "Po jednom velkém zklamání si člověk začne všechno hlídat. Kontrolujete, ověřujete, raději se na nic netěšíte, aby Vás to potom nebolelo. Bohužel se tak nedostane dovnitř ani to dobré, co k Vám chce přijít.",
+  "Milionářský kód": "Peníze můžete mít, a stejně v obchodě obracet každou korunu a bát se, že o všechno přijdete. Nebo je vyděláváte s velkou námahou a při představě opravdu velké částky se Vám sevře žaludek. V obou případech se vyplatí podívat se na to, co si o penězích v hloubi duše myslíte.",
+  "Změna uspořádání / Cizí místo": "Klidně můžete celý život bydlet ve stejném městě. Pocit cizího místa Vás dožene u rodinného stolu, na firemním večírku nebo ve vlastním obýváku, kdy se rozhlédnete a řeknete si, co tady vlastně dělám. Vaše místo existuje a tento program Vás k němu pořád postrkuje.",
+  "Mlha": "Rozhodujete se rychle a s jistotou. Až zpětně zjistíte, že jste si půlku věcí domysleli, například co si o Vás myslela kolegyně nebo proč byl doma někdo tak zamlklý. Mlha se rozplyne ve chvíli, kdy se člověka jednoduše zeptáte.",
+  "Ztráta autority": "Lidé se Vás ptají na radu a Vy je pošlete za někým, kdo tomu podle Vás rozumí víc. Zkušenosti máte, možná i roky praxe, jen si je nepočítáte. Autoritu tak pořád hledáte venku a svou vlastní přehlížíte.",
+  "Strach z naplnění kariéry": "Můžete pracovat dvanáct hodin denně a být ve své práci výborní. Jen ten jeden krok, vlastní projekt, vyšší cena nebo žádost o vedoucí místo, odkládáte už druhý rok. Vždycky se najde něco, co je potřeba udělat dřív.",
+  "Speciální mise, exkluzivní": "Celý život se možná snažíte být úplně normální, nevyčnívat a nemít zvláštní názory. A stejně Vám lidé říkají, že jste nějaký jiný. V obyčejném životě se cítíte jako v botách o číslo menších a Vaše jinakost je přitom přesně to, s čím máte pracovat.",
+  "Trenér, krotící agresi": "Všimli jste si, že konflikty si Vás nějak samy najdou? Křičící zákazník jde zrovna k Vám, v rodině se hádají a volají Vám. Můžete z toho být unavení, a přitom právě Vy máte v sobě klid, který takového člověka dokáže zastavit.",
+  "Akademické znalosti": "Diplom k tomu vůbec mít nemusíte. Někoho školní lavice trápila a dnes má doma plno knih, poslouchá přednášky v autě a do půlnoci hledá, jak věci fungují. Hlad po vědění patří k Vám, ať máte papír, nebo ne.",
+  "Vězeňský program": "Dveře jsou otevřené a Vy stejně nikam nejdete, protože se to nehodí, protože co by tomu řekli, protože je ještě potřeba něco dodělat. Svoje vězení si člověk umí postavit z povinností a z toho, co se má. Klíč od něj máte v ruce Vy.",
+  "Konečnost bytí": "Vztah skončil dávno a oba to víte, práce Vás ubíjí už třetí rok a ta stará věc na půdě čeká, až ji někdo vyhodí. Konec je pro Vás tak těžký, že raději táhnete dál i to, co už nežije. Jakmile něco opravdu uzavřete, uvolní se Vám obrovské množství síly.",
+  "Pošlapat víru / Obnovit víru": "„Já na nic takového nevěřím.“ Za touto větou bývá u tohoto programu velmi často velké zklamání. Kdysi jste věřili naplno, třeba člověku nebo myšlence, a dopadlo to špatně. Víra se dá obnovit a začíná se u té v sebe.",
+  "Škody na majetku": "Nové auto parkujete tak daleko od ostatních, že jdete k obchodu deset minut pěšky. Doma se bojíte, aby se něco nerozbilo, a nedokážete si věci užít. Strach o majetek Vám potom vezme víc radosti než jeden škrábanec.",
+  "Zmizení rodu. Degenerace / Síla rodu": "Na rodinné oslavě může sedět třicet lidí a Vy se mezi nimi cítíte jako host. O prarodičích víte jen pár vět a nikdo o nich nemluví. Tento program Vás zve, abyste se začali ptát, protože síla rodu k Vám přes tyhle příběhy teprve přijde.",
+  "Sebedestrukce": "Často vypadá úplně nevinně. Ještě jeden úkol, ještě jeden díl, čtyři hodiny spánku, oběd ve stoje a k doktorovi půjdete, až bude čas. Tělo to chvíli snáší a potom řekne dost samo.",
+  "Harmonie, znamení": "Možná jste se jako dítě naučili nebýt nápadní, protože se Vám pro něco smáli. Dnes se oblékáte jako ostatní, mluvíte jako ostatní a večer jste vyčerpaní, protože hrát někoho jiného stojí strašně moc sil. Vaše harmonie je v tom, čím se lišíte.",
+  "Vina pro všechny": "Někdo doma má špatnou náladu a Vy hned přemýšlíte, co jste udělali. Pomáháte, omlouváte se, berete na sebe i to, co s Vámi vůbec nesouvisí. A když si jednou uděláte víkend pro sebe, vina přijde ještě dřív než odpočinek.",
+  "Znehodnocení": "Uděláte velký kus práce a řeknete, že o nic nešlo. Dostanete kompliment a hned vysvětlujete, co se nepovedlo. Takhle si dokážete vymazat úplně všechno, čeho jste dosáhli, a potom máte pocit, že nic nemáte.",
+  "Neplodnost": "Tento program mluví velmi často o výsledcích. Dáte do něčeho rok práce, peníze i srdce a vrátí se Vám drobné. Potom stojí za to podívat se, jestli zaléváte svou vlastní zahradu, nebo už dlouho pečujete o cizí.",
+  "Systémová chyba, viry": "Vy tu chybu vidíte jako první, ve smlouvě, v systému i v tom, jak je doma rozdělená práce. Jen ji neřeknete nahlas, abyste nikoho neurazili. Všichni pak jedou dál podle nefunkčního plánu a nejvíc to unavuje Vás.",
+  "Tajná láska": "Tajná láska může být i sen. Roky chcete malovat, otevřít si kavárnu nebo se odstěhovat k moři a nikdy jste to nikomu neřekli, protože by Vám to vymluvili. Zkuste si ho přiznat alespoň sami před sebou.",
+  "Strach z důvěry v Boha": "Do kostela můžete chodit každou neděli nebo mít doma plno duchovních knih, a stejně mít v hlavě plán A, B i C. Pro jistotu, kdyby se vesmír nepostaral. Úplně se opřít a něco pustit z ruky je pro Vás ta nejtěžší lekce.",
+  "Lakomost": "Pro děti koupíte cokoli, kamarádům platíte kávu a sami chodíte třetí zimu ve stejných botách, protože ještě vydrží. Lakomost v tomto programu velmi často míří přímo na Vás. Zkuste si jednou koupit něco bez omluvy a bez vysvětlování.",
+  "Vychloubání": "O úspěchu řeknete tak mezi řečí a hned dodáte, že to byla náhoda. Potom jste ale celý den smutní, že si toho nikdo nevšiml. Touha, aby Vás někdo viděl a ocenil, je úplně normální a můžete ji klidně říct nahlas.",
+  "Posvátná oběť": "Zeptejte se sami sebe, co všechno už jste dali za jistotu. Někdo obětuje zdraví, někdo večery s dětmi a říká si, že to dělá pro rodinu. Tento program Vás učí poznat, co je pro Vás opravdu svaté a co už je jen zvyk.",
+  "Komplex závislých vztahů / Komfort": "Vystačíte si sami, nikoho neprosíte a v partnerství si držíte svůj prostor. Volný večer bez programu je pro Vás ale skoro nesnesitelný, hned pouštíte televizi, píšete zprávy nebo uklízíte. Závislost se umí schovat i do neustálé činnosti.",
+  "Strach z přijetí magické moci": "Intuici můžete mít tak silnou, že víte, kdo volá, ještě než se podíváte na telefon. Vy se tomu zasmějete a řeknete, že je to náhoda. Když svému vnitřnímu hlasu párkrát po sobě uvěříte, překvapí Vás, jak často má pravdu.",
+  "Přecenění síly, nespolehlivost upevnění/pojištění": "Třikrát zkontrolujete, jestli jste zamkli, máte záložní plán k záložnímu plánu a stejně čekáte, kdy se to celé zhroutí. Jistotu hledáte ve věcech kolem sebe a ona tam nikdy nebude úplná. Ta pevná roste uvnitř, z toho, co jste už zvládli.",
+  "Mnohorozměrný úspěch/Dar jako těžké břemeno („dar krále Midase“, „Zlatý dar“)": "Umíte toho tolik, že nevíte, co dřív. Kurz fotografie, vlastní značka, jazyk, a když už to začne fungovat, zaujme Vás něco dalšího. Takový dar potom začne být těžký, protože velký úspěch potřebuje, abyste u jedné věci chvíli zůstali.",
+  "Vysoká duchovní mise sjednocení": "Skupiny Vás mohou vyčerpávat a nejraději byste zůstali doma. A pak přijdete na oslavu, sednete si do kouta a za hodinu kolem Vás sedí lidé, kteří spolu roky nemluvili. Děje se to samo, stačí, že tam jste.",
+  "Vyhoštění ze systému": "Kdysi Vám možná někde dali najevo, že tam nepatříte, ve škole, v práci nebo v rodině. Od té doby si dáváte pozor, přikyvujete a vedení přenecháváte ostatním. V takovém systému Vás sice nechají, jen se v něm špatně dýchá.",
+  "Nebezpečí na cestě, pohyb vpřed, rozhodování": "Rozhodnutí odkládáte, čekáte na více informací, na lepší dobu nebo na znamení. Život mezitím rozhodne za Vás a často jinak, než byste chtěli. U tohoto programu Vás dlouhé stání na místě vyjde nejdráž.",
+  "Ochrana důležitých zájmů": "Za dítě, za kolegu nebo za cizího člověka na úřadě se dokážete postavit okamžitě. Když jde o Váš plat nebo o Váš volný víkend, řeknete, že to nějak dopadne. Zkuste tu samou sílu jednou použít i pro sebe.",
+  "Spiknutí, spiklenci": "Vejdete do místnosti, všichni ztichnou a Vy jste si jistí, že mluvili o Vás. Celý večer potom skládáte důkazy. Přitom máte na lidi kolem sebe velký vliv a velmi často Vás prostě jen berou vážně.",
+  "Skryté tajemství": "Největší tajemství tady bývá to, které tajíte sami před sebou. Všimnete si ho třeba podle toho, že Vás na někom něco strašně rozčiluje nebo naopak neuvěřitelně láká. Obojí Vám ukazuje kousek Vás, který jste ještě nepoznali.",
+  "Imobilizace": "Kalendář můžete mít plný a pořád někam běžet. Potom se podíváte zpátky a zjistíte, že řešíte ty samé hádky, ty samé peníze a ten samý typ vztahu jako před pěti lety. Zamrznout se dá i za běhu.",
+  "Chrám/znesvěcení": "Domov je u Vás možná průchozí. Sousedka přijde bez ohlášení, příbuzní zůstanou na víkend a Vy nemáte ani hodinu, kdy by na Vás nikdo nemluvil. Svůj chrám potřebujete, třeba jen jedny dveře, které můžete zavřít.",
+  "Paralelní láska": "Dva vztahy najednou k tomu mít nemusíte. Stačí dvě práce, tři rozečtené knihy, jeden projekt pro peníze a druhý pro duši a srdce, které chce být u všeho. Každé té lásce dáte trochu a nikde nejste celí.",
+  "Apogeum (krach). Nejlepší/nejhorší": "„Když to nemůžu udělat pořádně, tak to neudělám vůbec.“ Pokud tuhle větu používáte, program u Vás pracuje naplno. Spousta věcí potom nikdy nezačne, protože druhé místo je pro Vás skoro stejné jako prohra.",
+  "Nikdo": "V práci sedíte v poslední řadě, na schůzce neřeknete nic a na otázku, kdo jste, odpovíte jen jméno a zaměstnání. Splynout s davem je pohodlné a časem to začne bolet. Vaše cesta je jiná než ta, po které jdou všichni, a poznáte ji, až ji zkusíte.",
+  "Život v dostatku": "V krizi jste nejlepší, zorganizujete, zachráníte, seženete peníze na poslední chvíli. Potom přijde klidný měsíc a Vy jste nervózní a čekáte, co se pokazí. Dostatek je pro Vás nová zkušenost a je potřeba si na něj trochu zvyknout.",
+  "Neklidné duše": "Navenek klid, doma ticho, a Vy se ve tři ráno budíte a přemýšlíte o všem najednou. Nebo máte celý den pocit, že jste na něco zapomněli. Neklidná duše se ozývá právě v těchto tichých chvílích, kdy ji nemá co přehlušit.",
+  "Magické poznání. Idealizace rodiny": "Jestli jste na svou rodinu hodně přísní, může za tím být krásný obraz, který jste si o ní kdysi vytvořili. Maminka měla být vždycky laskavá a tatínek vždycky silný. Úleva přijde, když v nich uvidíte obyčejné lidi, kteří sami nevěděli, jak na to.",
+  "Zapouzdření, pohřbení/rozbití, nebezpečné skladování": "Jeden člověk nosí věci v sobě deset let, druhý je vysype na stůl hned, ještě než si je sám promyslí. Pokud patříte k těm druhým, znáte ten pocit večer, kdy byste polovinu slov vzali zpátky. Některé věci potřebují pár dní uzrát.",
+  "Skrývání pravdy": "Možná si řeknete, že přece nikdy nelžete. A potom se Vás někdo blízký zeptá, jak se máte, a Vy odpovíte, že dobře, i když jste celou noc nespali. O sobě takhle umíte mlčet celé roky a lidé kolem ani netuší, co prožíváte.",
+  "Rozvod": "Papírový rozvod to být vůbec nemusí. Jeden z Vás roste rychleji a ten druhý nestíhá, a tak začnete svůj růst brzdit, neřeknete, co Vás baví, a na kurz se raději nepřihlásíte. Vztah drží pohromadě a Vy se v něm pomalu rozcházíte sami se sebou.",
+  "Falešný": "Fotky jsou krásné, rodina v pořádku, práce dobrá a všichni Vám říkají, že máte všechno. Vy na to kýváte a uvnitř cítíte, že žijete podle cizího scénáře. Začít můžete malou věcí, která bude opravdu Vaše.",
+  "Přinášení dobra a přinášení štěstí": "Všem kolem nosíte dobrou náladu, pamatujete si narozeniny a první nabídnete pomoc. A pak přijdou Vaše narozeniny a zavolají dva lidé. Štěstí umíte rozdávat krásně, jen si z něj zapomínáte něco nechat.",
+  "Porušení hierarchie": "Poznáte se třeba v tom, že stojíte poctivě ve frontě a někdo předběhne. Ve Vás to vře ještě večer. Pravidla dodržujete do puntíku a velmi těžko snášíte, když pro ostatní neplatí. Přemýšlejte, která pravidla jsou Vaše a která jste jen převzali.",
+  "Zaměření/Rozptýlení": "Ráno si řeknete, že dnes uděláte jednu velkou věc. Odpovíte na e-maily, uklidíte stůl, přečtete článek, začnete něco dalšího a je večer. Velkých cílů máte dost a každý z nich dostal dnes pět minut.",
+  "Vězeň / Návrat svobody": "Jakmile je něco napevno, začne Vás to dusit. Dovolenou neplánujete, smlouvu nepodepíšete a na otázku, kam vztah směřuje, odpovíte vtipem. Na první pohled svoboda, a přitom Vás celou dobu vede strach ze závazku.",
+  "Krása, útulnost v domově": "Doma možná máte hromadu prádla na křesle a říkáte si, že na to teď není čas. Potom přijdete k někomu, kde je uklizeno, svítí lampička a voní káva, a najednou se Vám krásně dýchá. Domov na Vás působí mnohem víc, než si připouštíte.",
+  "Diktátor / Otevření síly ve prospěch lidí": "Svou sílu možná spíš schováváte. Mluvíte potichu, příkazy dáváte jako prosbu a stejně Vás všichni poslechnou. Bojíte se, že byste s ní někomu ublížili, a lidé by ji přitom od Vás potřebovali.",
+  "Duše přinesená v oběť / Neopodstatněná oběť": "Okolí o Vás říká, že máte lehký život. Usmíváte se, všechno klapne, nikdy si nestěžujete. O tom, co Vás bolí, neví nikdo, a kdyby se to dozvěděli, asi by se hodně divili.",
+  "Osamělá žena / Připoutání k matce": "Doma se Vás někdo zeptá, co je nového, a Vy zjistíte, že jste to všechno už řekli mamince. Nejsilnější pouto zůstalo u ní a člověk vedle Vás to cítí, i když nic neřekne. V posteli vedle sebe potom leží dva lidé a oba jsou trochu sami.",
+  "Válečník / Odmítání touhy dobývat": "„Já se s nikým hádat nebudu.“ Ustoupíte v práci, doma i na parkovišti a máte za to, že jste mírní. Svou bojovnou sílu přitom dobře znáte a trochu se jí bojíte. Potřebuje cíl, za kterým můžete jít.",
+  "Fyzická agrese / Dokazování, navracení své pravdy": "Vztek můžete celé roky polykat a na všechno říkat, že se nic nestalo. Tělo si ho zatím ukládá do ramen, do žaludku nebo do čelisti, kterou ráno sotva otevřete. Hýbejte se, sportujte a učte se říkat věci hned, dokud jsou ještě malé.",
+  "Fyzické utrpení / Oběť a Zachránce": "Telefon v jedenáct večer, někdo potřebuje pomoct a Vy už si obouváte boty. O svojí bolesti řeknete až ve chvíli, kdy sotva stojíte. Zachraňovat umíte krásně a teď se potřebujete naučit o pomoc i požádat.",
+  "Energetické působení na city / Milostná magie": "Zamilujete se a místo radosti přijde strach, že to skončí. Tak si raději držíte odstup, odepisujete až druhý den a tváříte se, že o nic nejde. Láska se takhle opravdu nedá ztratit, protože jste ji k sobě ani nepustili.",
+  "Temný mág / Vládce vědomí": "Přijdete do obchodu pro chleba a odejdete se smlouvou na nový tarif. Nebo Vás někdo tak dlouho přemlouvá, až souhlasíte, a doma nechápete proč. Vliv na druhé máte v sobě také a začíná tím, že si ochráníte svoje vlastní ne.",
+  "Potlačená duše / Zapomenuté pravdy": "Stačí, aby Vám někdo řekl „musíš“, a hned ve Vás něco vyletí. Reagujete prudčeji, než si situace zaslouží, a potom Vás to mrzí. Ozývá se tím velmi stará bolest z doby, kdy jste svou pravdu říct nesměli.",
+  "Rozklad a smrt mnoha Duší / Znovuzrození Duší": "Název zní těžce, tak se ho prosím nelekejte. V životě se projevuje třeba tím, že nedokážete přejít kolem člověka, kterému je zle, a že Vás nespravedlnost ve světě trápí, jako by se děla Vám. Lidem v krizi umíte pomoct znovu se postavit na nohy.",
+  "Svobodné vztahy": "Můžete být dvacet let v úplně klasickém manželství, s nedělními obědy a společným účtem. A občas se přistihnete, že se těšíte, až budete den sami. Potřeba volnosti k Vám patří a ve vztahu se o ní dá normálně mluvit.",
+  "Lehkomyslný mluvka": "Možná patříte k těm, kdo si každé slovo třikrát promyslí, protože jste kdysi něco řekli a dopadlo to špatně. Zprávu napíšete, smažete a napíšete znovu. Slova mají u Vás velkou váhu a mlčením o svou sílu přicházíte.",
+  "Překonávání obtíží": "Všechno běží, je klid, a Vy si najednou přiberete další práci nebo začnete řešit problém, který nikdo jiný nevidí. V boji se cítíte živí. Zkuste si odpočinutí jednou dovolit, i když jste si ho nevybojovali.",
+  "Osamělý mudrc": "Na oslavě se bavíte se všemi, smějete se, a cestou domů Vám je smutno. O tom, co Vás opravdu zajímá, jste zase neměli s kým mluvit. Stačí najít jednoho nebo dva lidi, kteří Vám rozumí, a ten pocit samoty se velmi změní.",
+  "Asketa": "Po týdnu diety přijde večer, kdy sníte celou čokoládu, nebo po měsíci šetření utratíte všechno za jedno odpoledne. Odpírání a přehánění jsou u tohoto programu dvě strany stejné věci. Nejvíc Vám dá, když si budete dopřávat pravidelně a v klidu.",
+  "Poutník": "Kufr můžete mít roky na půdě a celý život bydlet v jednom domě. Neklid se ozve na jaře, při pohledu na letadlo nebo když Vám někdo vypráví o cestách. Vaše duše potřebuje nové obzory a začít se dá klidně výletem do vedlejšího města.",
+  "Lídr": "„Tak to rozhodněte Vy,“ řeknete, a za týden Vás rozčiluje, jak špatně to rozhodli. Vy jste přitom od začátku věděli, jak na to. Vedení se bát nemusíte, lidé na Vaše slovo často čekají.",
+  "Inženýr": "Stůl máte možná plný papírů a klíče hledáte každé ráno. V hlavě přitom víte přesně, jak má co fungovat, a když Vám někdo něco vysvětlí jen napůl, nedá Vám to spát. Tenhle smysl pro systém můžete používat i ve svém vlastním životě.",
+  "Učený": "Dlouho můžete žít podle toho, co řekla škola, rodiče nebo někdo na internetu. A jednoho dne se zeptáte „a proč vlastně?“ a už Vás nikdo nezastaví. Vaše otázky jsou v tomto programu to nejcennější.",
+  "Ženské kouzlo": "Tohle kouzlo v sobě mají ženy i muži. Někdo se za Vámi otočí a Vy se podíváte, jestli nemáte něco na kabátě. Svoje kouzlo jako byste sami neviděli, a proto komplimentům nevěříte. Lidé ho z Vás přitom cítí, i když jste v teplákách.",
+  "Oběť lásky": "Jednou jste možná v lásce dali úplně všechno a dopadlo to bolestivě. Od té doby říkáte, že Vám je samotným nejlépe a že na vztahy nemáte čas. Srdce si takhle chráníte a zároveň ho necháváte zavřené i před tím, co by Vám udělalo dobře.",
+  "Ambice, touha zvítězit": "Hru, ve které nejste dobří, prostě nehrajete. Do soutěže se nepřihlásíte a řeknete, že Vás to nezajímá. Potom sledujete, kdo vyhrál, a v duchu si říkáte, že Vy byste to zvládli. Ambice máte a potřebují dostat šanci.",
+  "Duchovní stagnace": "Další kurz, další kniha, další učitel a pořád ten samý pocit. Informací máte tolik, že byste sami mohli učit. Pohne se to ve chvíli, kdy jednu jedinou věc z toho všeho začnete opravdu žít každý den.",
+  "Interakce": "Nejraději byste setkání zrušili, vymýšlíte výmluvu a nakonec stejně jdete. A domů se vracíte s úplně jinou energií, plní nápadů. Kontakt s lidmi Vás nabíjí víc, než si myslíte, jen si vybírejte s kým.",
+  "Vůdčí potenciál": "Sedíte na poradě, mlčíte a v hlavě máte celé řešení. Potom se ujme slova někdo jiný a Vy cestou domů přemýšlíte, proč jste nic neřekli. Zkuste příště promluvit jako první, i kdyby se Vám třásl hlas.",
+  "Ideální láska": "Dostanete dárek nebo pozvání na večeři a Vás napadne, že ve filmu by to bylo hezčí. Ideál v hlavě máte tak krásný, že vedle něj každý skutečný člověk prohraje. Všimněte si někdy, co pro Vás ten živý člověk dělá právě dnes.",
+  "Pevnost vědění": "Po rozhovoru s jedním člověkem si myslíte jedno, po rozhovoru s druhým pravý opak. Chybí Vám něco pevného, o co se můžete opřít. Tu oporu si postavíte z vlastních zkušeností, tedy z toho, co jste si sami prožili a ověřili.",
+  "Kyvadlo rovnováhy": "Lidé o Vás říkají, jak jste klidní. Nevidí, že si to samé rozhodnutí v hlavě přehazujete ze strany na stranu už týden. Jednou chcete, podruhé nechcete a nikdo okolo to netuší. Kyvadlo se zklidní, když si přiznáte, co opravdu cítíte.",
+  "Mírotvůrce": "Dva se doma hádají a Vy běháte od jednoho k druhému a vysvětlujete. Pro klid ustoupíte pokaždé, i když víte, že pravdu máte Vy. Mír, na který doplácíte jen Vy, je drahý a dlouho nevydrží.",
+  "Transformace": "Změnu cítíte dlouho dopředu a stejně se držíte zuby nehty toho, co znáte. A potom to přijde naráz, výpověď, stěhování nebo rozchod během jednoho měsíce. Když do změny vykročíte sami a včas, bývá mnohem mírnější.",
+  "Vědomá samota": "Jakmile odejde poslední návštěva, zapnete rádio, aby nebylo ticho. Samota je pro Vás nepříjemná, protože v ní začnete slyšet sami sebe. Zkuste s ní být deset minut denně a uvidíte, kolik odpovědí v ní na Vás čeká.",
+  "Uspořádanost": "Diář koupíte v lednu, v únoru ho nemůžete najít. Po řádu toužíte a pokaždé se to nějak rozpadne, protože chcete změnit všechno najednou. Začněte jednou zásuvkou nebo jednou pevnou hodinou v týdnu.",
+  "Pevnost ducha": "Můžete působit velmi citlivě, dojme Vás i obyčejný film a lidé mají tendenci Vás chránit. A potom přijde opravdu těžká situace a jste to Vy, kdo stojí a řeší. Tu pevnost máte v sobě a možná jste o ní dosud nevěděli.",
+  "Idealista": "„Lidi jsou prostě takoví.“ Když tohle říkáte často, zkuste si vzpomenout, kdy jste to řekli poprvé. Za cynismem bývá velký idealista, kterého někdo hluboce zklamal. Ten Váš krásný svět můžete začít tvořit alespoň kolem sebe.",
+  "Hledání svobody": "O svobodě si možná jen čtete nebo o ní sníte před spaním. Přes den se přizpůsobíte, vydržíte a mlčíte. Svoboda se potom hledá v seriálech, v jídle nebo ve víně. Stačí začít jedním malým rozhodnutím, které bude jen Vaše.",
+  "Ambice a energie": "Budík zvoní, Vy jste unavení už ráno a na otázku, co Vás baví, nemáte odpověď. Oheň ve Vás je, jen dlouho nedostal žádné dřevo. Vzpomeňte si, u čeho jste naposledy zapomněli na čas, a tam začněte.",
+  "Vykonavatel osudů": "Řeknete člověku jednu větu, sami na ni zapomenete, a on Vám po letech napíše, že mu změnila život. Vliv na lidi máte i ve chvílích, kdy se držíte stranou a k ničemu se nechcete vyjadřovat. Je dobré o něm vědět, aby Vaše slova pomáhala.",
+  "Nepřijetí vlastního těla (krásy)": "Cvičíte pětkrát týdně, hlídáte si, co jíte, ostatní Vám říkají, že vypadáte dobře, a stejně se v zrcadle díváte jen na to jedno místo. O tělo se staráte a zároveň s ním vedete válku. Zkuste mu jednou poděkovat za to, co pro Vás každý den dělá.",
+  "Patriarcha": "Odpovědnost za rodinu můžete rádi nechávat na někom jiném, ať to vyřeší za Vás. A pak se diví celá rodina i Vy, proč nic nedrží pohromadě. Pevnou půdu pod nohama získáte tím, že něco vezmete do svých rukou.",
+  "Mrcha": "Ten název si prosím neberte osobně. Můžete být velmi tichý a slušný člověk, který se na všechny usmívá a v duchu říká věci, za které by se styděl. Tahle ostrá energie Vám může krásně sloužit, když s ní jednou jasně řeknete, že tohle ne.",
+  "Diplomat": "Na všechno umíte najít pěkná slova a s každým vyjdete. Na otázku, co si myslíte Vy, odpovíte, že na tom něco je. Opravdový diplomat svůj názor má a umí ho říct tak, aby ho druhý dokázal slyšet.",
+  "Oběť pro sen": "Sen jste možná uložili do šuplíku, až děti vyrostou, až bude víc peněz, až bude klid. Žijete pohodlně a jednou za čas Vás něco píchne u srdce, když vidíte, že někdo jiný to udělal. I malý krok směrem k tomu snu ten pocit velmi rychle změní.",
+  "Vědomá oběť": "Těžkou situaci obejdete jednou, podruhé, a ona se Vám pokaždé vrátí, jen v jiném kabátě. Jiný šéf, ta samá hádka. Život Vás k ní vodí, dokud jí jednou neprojdete celou, a potom je najednou pryč.",
+  "Trenér": "Na ostatní máte trpělivost, povzbudíte je a pochválíte za každý malý krok. Sami sobě řeknete, že to bylo slabé a zítra musíte přidat. Zkuste být dobrým trenérem i pro sebe, výsledky potom přijdou rychleji.",
+  "Pán svého osudu": "„Uvidíme, jak to dopadne.“ Čekáte, co řekne rodina, šéf nebo okolnosti, a potom máte pocit, že Váš život řídí někdo jiný. Volant přitom leží celou dobu před Vámi a stačí na něj položit ruce.",
+  "Osvícený": "Můžete žít rychle, pořád online, pořád mezi lidmi, a jakmile se rozhovor dostane do hloubky, uděláte vtip. Ta hloubka ve Vás je a trochu se bojíte, co byste v ní našli. Většinou tam bývá víc síly než bolesti.",
+  "Bezhlavý romantik": "O lásce mluvíte rozumně, máte seznam vlastností a romantické filmy Vás prý nudí. A pak si doma pustíte tu jednu písničku a máte slzy v očích. Ten romantik ve Vás žije a zaslouží si, aby o něm věděl i někdo jiný.",
+  "Osvobození": "Ráno první cigareta, večer hodinu v telefonu a v neděli oběd u rodičů, na který se Vám nechce už deset let. Závislosti bývají takhle obyčejné a člověk si na ně zvykne. Vyberte si jednu z nich a zkuste ji na měsíc pustit.",
+  "Nedostatek víry v sebe sama": "Mluvíte sebejistě, všechno zařídíte a lidé se o Vás opírají. Večer se někoho blízkého ptáte, jestli to podle něj bylo dobré. Potvrzení zvenku Vám vydrží asi do druhého dne a právě proto ho potřebujete začít hledat u sebe.",
+  "Zvrat osudu": "Každý den stejná cesta, stejný oběd, stejná dovolená a Vy jste s tím spokojení. Osud potom udělá zatáčku za Vás, někdy docela ostrou. Když do života sami pustíte trochu změny, velké zvraty už Vás tolik nepřekvapí.",
+  "Cesta pokušení": "Sladké nekupujete domů, na večírek raději nejdete a na hezkého člověka se ani nepodíváte, pro jistotu. Držíte se tak pevně, že na pokušení myslíte celý den. Trocha obyčejné radosti Vám dá víc síly než další zákaz.",
+  "Promarněná šance": "Nabídka přijde a Vy odpovíte, že si to rozmyslíte. Ještě kurz, ještě zhubnout, ještě počkat na jaro. Šance k Vám chodí docela často a poznáte je podle toho, že na ně nikdy nejste úplně připravení.",
+  "Metamorfózy osudu": "Pokud změny nemáte rádi, asi si pamatujete každou, která Vás potkala, na den přesně. Bolely hlavně proto, že jste se dlouho drželi toho, co už odcházelo. Zkuste se podívat zpátky a uvidíte, že po každé z nich jste o kus silnější.",
+  "Oheň lásky": "Máte hezký, klidný vztah, večer čaj a dobrou noc. A někdy se ptáte, jestli to má být všechno. Ten oheň jste možná kdysi ztlumili, protože Vás popálil. Můžete ho zase trochu přiložit, klidně začněte dotekem nebo jedním společným večerem bez telefonu.",
+  "Tvůrce nové reality": "Děláte to tak, jak se to dělalo vždycky, a v hlavě přitom vidíte, že by to šlo úplně jinak. Nápady si necháváte pro sebe, protože by Vám stejně řekli, že to nejde. Vaše nová realita začíná první věcí, kterou uděláte po svém.",
+  "Láska bez hranic": "Někomu jste své srdce otevřeli dokořán a on toho využil. Dnes jste na lidi milí, a přesto je dál než do předsíně nepustíte. Láska ve Vás zůstala obrovská a s dobrou hranicí ji můžete znovu dávat bez strachu.",
+  "Úspěšný vládce": "Doma nikdo neví, kdo má co na starosti, v práci hoří termíny a Vy říkáte, že se to nějak vyřeší. Potom jste z toho chaosu unavení. Vládce ve Vás čeká, až si sednete, vezmete papír a rozhodnete, jak to bude."
 };
 
 const BACK_LINK = '<a class="mo-nav-back" href="#obsah-rozboru">Obsah</a>';
@@ -466,9 +466,13 @@ function addChapterAnchors(html) {
   const pm = /class="program-print-combination">\s*([0-9-]+)/.exec(html);
   const programKey = pm ? pm[1] : "";
   let out = html;
-  CHAPTERS.forEach(function (ch) {
-    const idx = out.indexOf(ch.marker);
+  CHAPTERS.forEach(function (chapter) {
+    const idx = out.indexOf(chapter.marker);
     if (idx < 0) return;
+    // V mužském rozboru se kapitola jmenuje Ideální partnerka.
+    const ch = chapter.id === "kap-partner" && html.indexOf("<h2>Ideální partnerka</h2>") >= 0
+      ? Object.assign({}, chapter, { title: "Ideální partnerka" })
+      : chapter;
     found.push(ch);
     out = out.slice(0, idx) + renderOpenerHTML(ch, found.length, karmaKey, programKey) + out.slice(idx);
   });
