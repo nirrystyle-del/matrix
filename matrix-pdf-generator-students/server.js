@@ -122,7 +122,7 @@ app.post("/generate", async function (req, res) {
 
 const filePrefix = printMode === "bw" ? "TISK - " : "";
   if (outputType === "explanation" || outputType === "explanationpdf") {
-    const explanationDoc = `
+    const buildExplanation = pages => `
       <!DOCTYPE html>
       <html lang="cs">
       <head>
@@ -133,13 +133,13 @@ const filePrefix = printMode === "bw" ? "TISK - " : "";
         ${bwCssLink}
       </head>
       <body class="explanation-pdf-body${bwClass}">
-        ${renderStudentExplanationHTML({ name, birthDate, gender, sections: explanationSections })}
+        ${renderStudentExplanationHTML({ name, birthDate, gender, sections: explanationSections, pages })}
       </body>
       </html>
     `;
     if (outputType === "explanationpdf") {
       try {
-        const pdf = await buildPlainPdf(explanationDoc);
+        const pdf = await buildExplanationPdf(buildExplanation);
         res.setHeader("Content-Type", "application/pdf");
         return res.send(pdf);
       } catch (err) {
@@ -147,7 +147,7 @@ const filePrefix = printMode === "bw" ? "TISK - " : "";
         return res.status(500).send("Vysvětlení se nepodařilo uložit jako PDF.");
       }
     }
-    return res.send(addClientPages(explanationDoc));
+    return res.send(addClientPages(buildExplanation(null)));
   }
 
   const matrix = calculateMatrix(birthDate);
@@ -306,15 +306,15 @@ async function buildWithPageNumbers(mainHtml, wantPdf) {
   }
 }
 
-async function buildPlainPdf(html) {
+// Vysvětlení s klikacím obsahem, čísla stran se zjistí stejně jako u rozboru.
+async function buildExplanationPdf(build) {
   const browser = await launchBrowser();
   try {
     const page = await browser.newPage();
-    let pdf = await renderPdf(page, html);
+    const pages = findDestPages(await renderPdf(page, build(null)));
     let fitMap = {};
     try { fitMap = await page.evaluate(measureAndFit); } catch (e) { fitMap = {}; }
-    if (Object.keys(fitMap).length) pdf = await renderPdf(page, injectFit(html, fitMap));
-    return pdf;
+    return await renderPdf(page, injectFit(build(pages), fitMap));
   } finally {
     await browser.close();
   }

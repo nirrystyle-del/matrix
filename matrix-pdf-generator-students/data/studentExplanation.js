@@ -4,6 +4,9 @@
 // =========================
 
 const { renderCoverHTML } = require("./cover");
+const { NAV_CSS } = require("./navigation");
+
+const TOC_PAGE_LIMIT = 15;
 
 // Kapacita jedné strany A4 (počet znaků textu).
 const FIRST_PAGE_LIMIT = 2800;
@@ -113,7 +116,38 @@ function paginateBlocks(blocks) {
   return pages;
 }
 
-function renderSection(section) {
+// Klikací obsah: každý blok s nadpisem má svůj řádek a na své stránce odkaz zpět na obsah.
+function renderTocHTML(items, pages) {
+  const list = [];
+  for (let i = 0; i < items.length; i += TOC_PAGE_LIMIT) list.push(items.slice(i, i + TOC_PAGE_LIMIT));
+
+  return list.map(function(part, index) {
+    const rows = part.map(function(it) {
+      const page = pages && pages[it.id] ? pages[it.id] : "";
+      return `
+        <a class="mo-toc-item" href="#${it.id}">
+          <span class="mo-toc-row"><span class="mo-toc-title">${escapeHtml(it.title)}</span><span class="mo-toc-dots"></span><span class="mo-toc-page">${page}</span></span>
+        </a>`;
+    }).join("");
+
+    return `
+      <section class="reading-section mo-toc-page"${index === 0 ? ' id="obsah-vysvetleni"' : ""}>
+        <div class="mo-toc-inner">
+          <div class="mo-toc-kicker">Průvodce</div>
+          <h2 class="mo-toc-heading">Obsah vysvětlení</h2>
+          ${index === 0 ? '<p class="mo-toc-lead">Vysvětlení je klikací, stačí kliknout na název a hned se dostanete na jeho stránku. Odkazem Obsah vpravo nahoře se sem kdykoli vrátíte.</p>' : ""}
+          <div class="mo-toc-list">${rows}</div>
+        </div>
+      </section>`;
+  }).join("\n");
+}
+
+const EXPLANATION_NAV_CSS = `
+<style>
+  section.personal-answer-page[id] { position: relative !important; }
+</style>`;
+
+function renderSection(section, sectionIndex) {
   const title = String(section.title || "").trim();
   const blocks = extractBlocks(sanitizeHtml(section.html));
 
@@ -133,7 +167,8 @@ function renderSection(section) {
     }
 
     return `
-      <section class="personal-answer-page${index === 0 ? "" : " personal-answer-page--continue"}">
+      <section class="personal-answer-page${index === 0 ? "" : " personal-answer-page--continue"}"${index === 0 ? ` id="ex-blok-${sectionIndex + 1}"` : ""}>
+        ${index === 0 && title ? '<a class="mo-nav-back" href="#obsah-vysvetleni">Obsah</a>' : ""}
         <div class="personal-answer-inner">
           ${header}
           <div class="personal-answer-content">
@@ -167,10 +202,15 @@ function renderStudentExplanationHTML(options) {
   });
 
   const sectionsHTML = sections.map(renderSection).join("\n");
+  const tocItems = sections.map(function(section, i) {
+    return { id: "ex-blok-" + (i + 1), title: String((section && section.title) || "").trim() };
+  }).filter(function(it) { return it.title; });
+  const tocHTML = tocItems.length ? NAV_CSS + EXPLANATION_NAV_CSS + renderTocHTML(tocItems, options.pages) : "";
 
   return `
     <div class="report-wrapper explanation-wrapper">
       ${coverHTML}
+      ${tocHTML}
       ${sectionsHTML}
     </div>
   `;
